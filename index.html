@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>諏訪ノート | 諏訪エリアの歴史・グルメ・地元企業めぐり</title>
+  <meta name="description" content="長野県・諏訪エリア（諏訪・茅野・岡谷・下諏訪・富士見・原村）の歴史、地元グルメ、ものづくり優良企業を深掘りするローカルブログ。">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a class="site-title" href="/">諏訪<span>ノート</span></a>
+      <nav>
+        <a href="/">記事一覧</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>諏訪の歴史・グルメ・企業をじっくり味わう。</h1>
+      <p>諏訪市・茅野市・岡谷市・下諏訪町・富士見町・原村の「知るとちょっと面白い」を、地元目線で記録していくノートです。</p>
+    </section>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-cat="all">すべて</button>
+      <button class="filter-btn" data-cat="history">歴史・神社</button>
+      <button class="filter-btn" data-cat="gourmet">グルメ</button>
+      <button class="filter-btn" data-cat="company">地元企業</button>
+    </div>
+
+    <div class="post-list">
+      <a class="post-card" href="#" data-cat="history">
+        <div class="post-meta">
+          <span>2026-12-03</span>
+          <span class="tag">歴史・神社</span>
+        </div>
+        <h2>【準備中】諏訪大社四社めぐりの歩き方と、諏訪の歴史ざっくり入門</h2>
+        <p>上社・下社の違いや見どころ、あわせて立ち寄りたい歴史スポットをまとめる予定です。</p>
+      </a>
+
+      <a class="post-card" href="#" data-cat="gourmet">
+        <div class="post-meta">
+          <span>2026-12-03</span>
+          <span class="tag tag-gourmet">グルメ</span>
+        </div>
+        <h2>【準備中】地元の人が通う諏訪エリアのおすすめランチ・蕎麦・居酒屋まとめ</h2>
+        <p>観光ガイドの定番だけでなく、普段づかいしたくなる諏訪・茅野・岡谷のお店を紹介予定です。</p>
+      </a>
+
+      <a class="post-card" href="#" data-cat="company">
+        <div class="post-meta">
+          <span>2026-12-03</span>
+          <span class="tag tag-company">地元企業</span>
+        </div>
+        <h2>【準備中】なぜ諏訪は「東洋のスイス」になったのか？歴史と地元ものづくり企業</h2>
+        <p>明治の製糸業から精密工業へ。諏訪エリアに世界シェアを持つ企業が集まる背景を深掘りします。</p>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 諏訪ノート — Hosted on Azure Static Web Apps (Free)
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.post-card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        cards.forEach(card => {
+          card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
