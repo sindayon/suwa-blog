@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://suwa-blog.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -11,7 +11,17 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://freecloudnote.com/posts/2026-12-15-gemini-api-429-503-azure-functions.html</loc>
+    <loc>https://suwa-blog.com/posts/2026-12-16-suwa-tateishi-park-guide.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suwa-blog.com/posts/2026-12-16-suwa-chino-onsen-guide.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suwa-blog.com/posts/2026-12-15-suwa-chino-kanten-history.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
@@ -44,10 +54,5 @@
     <loc>https://suwa-blog.com/posts/2026-12-03-suwa-taisha-kamisha.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
-    <url>
-    <loc>https://suwa-blog.com/posts/2026-12-16-suwa-tateishi-park-guide.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <priority>0.8</priority>
-  </url>
   </url>
 </urlset>
