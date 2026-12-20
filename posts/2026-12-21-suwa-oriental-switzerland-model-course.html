@@ -180,32 +180,6 @@
       vertical-align: middle;
     }
 
-    /* 動画レスポンシブ枠 */
-    .video-wrap {
-      position: relative;
-      padding-bottom: 56.25%;
-      height: 0;
-      overflow: hidden;
-      border-radius: 10px;
-      margin: 18px 0 8px;
-      border: 1px solid var(--border);
-      background: #000;
-    }
-    .video-wrap iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-    .video-caption {
-      font-size: 0.84rem;
-      color: var(--sub);
-      text-align: center;
-      margin: 0 0 22px;
-    }
-
     /* 実用メモボックス */
     .info-card {
       background: #f9fafb;
@@ -399,16 +373,20 @@
 
         <p>ここが世界でも極めて珍しい理由は、博物館の中に現役の製糸工場<strong>「宮坂製糸所」</strong>が併設されていること。ガラス越しではなく、繭（まゆ）から細い生糸を巻き取る繰糸機の音と職人の手仕事を間近で見られます。「繊細な機械を地元で改良し続けたから、戦後の時計・カメラ・プリンターへ進化できた」という歴史が、理屈抜きで腑に落ちる場所です。</p>
 
-        <div class="video-wrap">
-          <iframe src="https://www.youtube.com/embed/P-U6PW3vtQU" title="岡谷蚕糸博物館シルクファクトおかや公式紹介動画" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=P-U6PW3vtQU" target="_blank" rel="noopener noreferrer" aria-label="岡谷蚕糸博物館シルクファクトおかや公式紹介動画をYouTubeで見る">
+          <img src="https://img.youtube.com/vi/P-U6PW3vtQU/hqdefault.jpg" alt="岡谷蚕糸博物館シルクファクトおかや公式紹介動画のサムネイル">
+          <span class="yt-play" aria-hidden="true"></span>
+          <span class="yt-badge">▶ YouTube公式動画を見る</span>
+        </a>
         <p class="video-caption">公式動画：併設の宮坂製糸所で諏訪式・上州式・自動繰糸機が動く現場と展示室・体験の様子</p>
 
         <p>さらに館内には、明治5年に世界遺産・富岡製糸場へ導入された<strong>「フランス式繰糸機」</strong>（現存する貴重な2釜を所蔵）の復元機も展示。<strong>毎月第2土曜日</strong>には繭を煮て糸口を取り、生糸を繰り取る実演を間近で見学できます。</p>
 
-        <div class="video-wrap">
-          <iframe src="https://www.youtube.com/embed/E4hh8QnRAHs" title="フランス式繰糸機の復元機による繰糸実演（岡谷蚕糸博物館公式）" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
-        </div>
+        <a class="yt-card" href="https://www.youtube.com/watch?v=E4hh8QnRAHs" target="_blank" rel="noopener noreferrer" aria-label="フランス式繰糸機の復元機による繰糸実演動画をYouTubeで見る">
+          <img src="https://img.youtube.com/vi/E4hh8QnRAHs/hqdefault.jpg" alt="フランス式繰糸機の復元機による繰糸実演動画のサムネイル">
+          <span class="yt-play" aria-hidden="true"></span>
+          <span class="yt-badge">▶ YouTube公式動画を見る</span>
+        </a>
         <p class="video-caption">公式動画：毎月第2土曜日に実演される「フランス式繰糸機（復元機）」の精巧な動き</p>
 
         <div class="info-card">
