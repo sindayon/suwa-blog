@@ -1,3 +1,467 @@
+
+Gemini
+チャットを新規作成
+ライブラリ
+画像
+スケジュール設定済み
+学生
+
+その他
+ノートブックを新規作成
+AZURE ブログ
+マンジャロ体験記
+納品番号等取得方法
+すべてのノートブック
+文字がはみでているところがあるので、そこは、文字がはいるよう、行間つめていいので、調整して
+月次報告スライド作成
+スケッチのリクエスト
+画面下部がクリックできない時の対処法
+Fire TV Stick設定方法
+JPEGをマンガみーや用ZIPに変換
+PowerPoint編集機能
+JBLスピーカー自動電源オフ解除
+スレッズリンクの削除
+和風絵画の生成
+BRAVIAとスピーカーの接続方法
+SNSの怪しいDMを見抜く
+長野県の名物一覧
+地域別信州そばの多様性
+長野のおすすめグルメ
+インスタ名前欄の漢字活用法
+TOEIC当日欠席の判断
+岡谷の焼肉バル
+Geminiの活用アイデアと自動化
+高校生の球団選択とドラフト制度
+ローカルLLMでPDF管理
+ファイル自動保存機能について
+Gemini との会話
+https://suwa-blog.com/posts/2026-12-22-suwa-taisha-4sha-meguri.html　ちょっと諏訪大社の写真が少ないね　もう少しなんとかならない？
+
+現在の「四社めぐり」記事は、御朱印の写真（2種類・うち1枚が冒頭と後半で重複）に対して、境内の写真が3枚だけ（上社本宮の大鳥居・下社秋宮の神楽殿・下社春宮の下馬橋）になっているため、少し寂しく見えています。
+
+実は、以前の上社・下社記事用にアップロードした 諏訪大社の写真ストックがすでにサーバーに15枚以上ある ため、画像を新しく用意・アップロードしなくても、HTMLを差し替えるだけで今すぐ境内の写真を一気に増やせます。
+
+1. 手間ゼロで今すぐできる改善プラン（既存ストックから＋5〜6枚追加）
+すでにある写真を使って、記事の流れに合わせて次のように配置し直すと見栄えがガラッと変わります。
+
+冒頭の重複を解消
+
+同じ御朱印写真（goshuin-suwa-taisha-4sha.jpg）が冒頭とセクション5に2回出ているため、冒頭は「大鳥居」や「四社の比較イメージ」に差し替え、御朱印はセクション5の主役に絞る。
+
+「1. 四社めぐりとは？」に比較イラストを追加
+
+kamisha-comparison.jpg（本宮と前宮の比較イラスト）を入れて、まずは視覚的に雰囲気の違いを伝える。
+
+「2. 諏訪大社の歴史」に象徴的な2枚を追加
+
+自然信仰・本殿がない話： kamisha-suzuriishi.jpg（上社本宮の巨岩・硯石）
+
+御柱祭の話： kamisha-onbashira.jpg（本宮の一之御柱）または shimosha-harumiya-onbashira.jpg（春宮の二之御柱）
+
+「4. 1日モデルスケジュール」に巡る順番どおりの境内写真を追加
+
+上社パート： kamisha-nunobashi.jpg（本宮の布橋）や kamisha-kaguraden.jpg（本宮の神楽殿）
+
+下社パート： shimosha-harumiya-heihaiden.jpg（春宮の幣拝殿）や shimosha-akimiya-neirinosugi.jpg（秋宮の寝入りの杉）
+
+※あわせて1点確認ですが、現在の記事HTMLでは上社本宮の大鳥居だけパスが /kamisha-torii.jpg（/images/ なし）になっています。もし images/ フォルダへ移動済みで画像が表示されていない場合は、/images/kamisha-torii.jpg に直すだけで復活します。
+
+2. さらに完璧にするなら「上社 前宮」だけ2枚足す
+手持ちストックの中で唯一、「上社 前宮」の実物写真だけがありません。四社すべての実物写真を揃えたい場合は、次のどちらかで2枚ほど補完すると完成度が上がります。
+
+Wikimedia Commons で探す： Suwa Taisha Maemiya や 諏訪大社前宮 で検索し、「本殿と4本の御柱」「水眼（すいが）の清流」あたりを2枚ダウンロードして images/ に入れる。
+
+現地で撮る： 前宮は茅野市宮川なので、お出かけついでにスマホで撮った実写を入れる。
+
+次のどちらで進めましょうか？
+
+まずは画像アップ不要の「既存ストック増量版HTML」を今すぐ作成する（HTMLをコピペ差し替えするだけで即反映）
+
+上社前宮の写真を2枚ほど用意してから、四社フル装備のHTMLを作成する
+
+いや、御朱印は冒頭にもってきたい
+
+承知しました！四社すべての実物御朱印が並んだ写真はこの記事ならではの強いフックなので、冒頭（アイキャッチ）は御朱印のままキープするのが一番いいですね。
+
+冒頭の御朱印はそのまま残しつつ、すでにある /images/ フォルダのストックを使って写真を一気に増量（計11枚：御朱印2枚＋境内・図解9枚）した差し替え用HTMLを作成しました。画像の追加アップロードは不要で、HTMLを差し替えるだけで反映されます。
+
+今回の変更ポイント
+冒頭はそのまま四社御朱印をキープ： 一番目立つトップに goshuin-suwa-taisha-4sha.jpg を配置し、セクション5の重複掲載だけ外して木製の猫柄御朱印帳カットを主役に整理。
+
+上社本宮の大鳥居パスを修正： /kamisha-torii.jpg → /images/kamisha-torii.jpg に修正（他の上社画像もすべて /images/ に統一）。
+
+境内写真・図解を＋6枚追加：
+
+セクション1：本宮と前宮の比較イラスト（実写がない前宮の雰囲気を視覚的に補完）
+
+セクション2：上社本宮の「硯石」「一之御柱」を追加して古代信仰・御柱祭を視覚化
+
+セクション4：モデルスケジュールの下に、上社本宮（布橋・神楽殿）＆下社春宮（下馬橋・幣拝殿）の4枚ギャラリー（PC2列×2段／スマホ1列）を新設
+
+差し替え用HTML（posts/2026-12-22-suwa-taisha-4sha-meguri.html）
+GitHubで該当ファイルを開き、中身を丸ごと以下に差し替えて Commit changes してください。
+
+HTML
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【完全ガイド】長野県・諏訪大社「四社めぐり」｜歴史・車と電車のアクセス・1日モデルスケジュール＆実物御朱印レポ | 長野県 諏訪ノート</title>
+  <meta name="description" content="長野県・諏訪大社の四社めぐり（上社本宮・前宮、下社春宮・秋宮）を1日で楽しむ完全ガイド。古代信仰や御柱祭の歴史、車と電車・バスのアクセス比較、目的別モデルスケジュール、四社すべて集めた実物の御朱印写真まで地元目線でまとめました。">
+  <link rel="canonical" href="https://suwa-blog.com/posts/2026-12-22-suwa-taisha-4sha-meguri.html">
+  <meta property="og:title" content="【完全ガイド】長野県・諏訪大社「四社めぐり」｜歴史・アクセス・1日モデルスケジュール＆実物御朱印レポ">
+  <meta property="og:description" content="上社（本宮・前宮）と下社（春宮・秋宮）を巡る諏訪大社「四社めぐり」。歴史の要点、車・公共交通機関それぞれの回り方と1日モデルコース、実際に拝受した四社すべての御朱印写真までまとめました。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://suwa-blog.com/posts/2026-12-22-suwa-taisha-4sha-meguri.html">
+  <meta property="og:image" content="https://suwa-blog.com/images/goshuin-suwa-taisha-4sha.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/suwa-blog_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .photo-grid figure {
+      margin: 0;
+      text-align: center;
+    }
+    .photo-grid img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+    }
+    .photo-grid figcaption {
+      font-size: 0.82rem;
+      color: var(--sub);
+      margin-top: 6px;
+      line-height: 1.5;
+    }
+    @media (max-width: 640px) {
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a class="site-title" href="/">諏訪<span>ノート</span></a>
+      <nav>
+        <a href="/">記事一覧</a>
+        <a href="https://forms.gle/koV2iRkBDaqM7jhi9" target="_blank" rel="noopener noreferrer">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="article-wrap">
+      <a class="back-link" href="/">← 記事一覧に戻る</a>
+      <div class="post-meta">
+        <time datetime="2026-12-22">2026-12-22</time>
+        <span class="tag">歴史・神社</span>
+        <span class="tag tag-sightseeing">観光・絶景</span>
+      </div>
+      <h1>【完全ガイド】長野県・諏訪大社「四社めぐり」｜歴史・車と電車のアクセス・1日モデルスケジュール＆実物御朱印レポ</h1>
+
+      <div class="article-body">
+        <p>全国に約1万社以上ある諏訪神社の総本社であり、日本最古級の神社の一つとして知られる長野県の<strong>「諏訪大社（すわたいしゃ）」</strong>。実は諏訪大社はひとつの神社ではなく、諏訪湖を挟んで南と北に分かれた<strong>4つのお宮（上社本宮・上社前宮・下社春宮・下社秋宮）</strong>の総称です。</p>
+
+        <p>この4つのお宮すべてを参拝する旅は<strong>「四社めぐり（四社まいり）」</strong>と呼ばれ、社殿の造りも、御神体も、境内の空気感もそれぞれ異なるため、巡るほどに諏訪の歴史と信仰の奥深さを体感できます。</p>
+
+        <p>この記事では、初めて四社めぐりを計画する方に向けて、<strong>ざっくりわかる諏訪大社の歴史、車と電車・バスそれぞれの交通手段と注意点、1日モデルスケジュール</strong>、そして<strong>筆者自身が実際に拝受した四社すべての御朱印レポ</strong>までをまとめて解説します。</p>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/goshuin-suwa-taisha-4sha.jpg" alt="諏訪大社四社（上社本宮・上社前宮・下社秋宮・下社春宮）すべての御朱印を並べた写真">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">筆者が実際に拝受した諏訪大社四社の御朱印（右から本宮・前宮・秋宮・春宮）。四社それぞれ角印の色が異なります</figcaption>
+        </figure>
+
+        <nav class="callout" aria-label="目次" style="margin: 24px 0;">
+          <strong>この記事の目次</strong>
+          <ol style="margin: 8px 0 0; padding-left: 20px;">
+            <li><a href="#overview" style="color: inherit;">諏訪大社「四社めぐり」とは？位置関係と基本ルール</a></li>
+            <li><a href="#history" style="color: inherit;">参拝前に知ると10倍面白い！諏訪大社の歴史3ポイント</a></li>
+            <li><a href="#access" style="color: inherit;">【車 vs 電車・バス】交通機関と移動のコツ・注意点</a></li>
+            <li><a href="#schedule" style="color: inherit;">目的別・四社めぐり1日モデルスケジュール（車／電車・バス）</a></li>
+            <li><a href="#goshuin" style="color: inherit;">【実物レポ】四社めぐりの御朱印帳と記念品の楽しみ方</a></li>
+            <li><a href="#detail-guides" style="color: inherit;">各お宮の詳しい見どころ＆あわせて立ち寄りたい周辺スポット</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="overview">1. 諏訪大社「四社めぐり」とは？位置関係と基本ルール</h2>
+        <p>諏訪大社は、諏訪湖の南側に位置する<strong>「上社（かみしゃ）」の2宮</strong>と、北側の下諏訪町に位置する<strong>「下社（しもしゃ）」の2宮</strong>の合計4社で構成されています。上社エリアと下社エリアは、諏訪湖を挟んで直線距離で約10km前後（車で約25〜30分）離れています。</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>区分</th>
+              <th>お宮の名前</th>
+              <th>所在地</th>
+              <th>特徴・ひとこと</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2"><strong>上社</strong><br>（諏訪湖の南）</td>
+              <td><strong>本宮（ほんみや）</strong></td>
+              <td>諏訪市中洲宮山</td>
+              <td>重要文化財の社殿群と長い回廊「布橋」が並ぶ荘厳な表舞台</td>
+            </tr>
+            <tr>
+              <td><strong>前宮（まえみや）</strong></td>
+              <td>茅野市宮川</td>
+              <td>諏訪信仰発祥の地。四社で唯一「本殿」があり、4本の御柱すべてを間近で見られる</td>
+            </tr>
+            <tr>
+              <td rowspan="2"><strong>下社</strong><br>（諏訪湖の北）</td>
+              <td><strong>春宮（はるみや）</strong></td>
+              <td>下諏訪町大門</td>
+              <td>砥川沿いの静かな聖域。下馬橋や徒歩圏の「万治の石仏」が見どころ</td>
+            </tr>
+            <tr>
+              <td><strong>秋宮（あきみや）</strong></td>
+              <td>下諏訪町武居</td>
+              <td>旧街道の宿場町に佇む華やかなお宮。神楽殿の大しめ縄・青銅製狛犬は圧巻</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/kamisha-comparison.jpg" alt="重厚な社殿群の上社本宮（左）と、森と清流・4本の御柱に囲まれた素朴な上社前宮（右）の比較イラスト">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">同じ上社でも雰囲気は対照的。荘厳な「本宮（左）」と、森と清流に包まれた素朴な「前宮（右）」（イメージイラスト）</figcaption>
+        </figure>
+
+        <div class="callout">
+          <strong>回り方に決まった順番はあるの？</strong><br>
+          四社めぐりに<strong>「この順番で回らなければならない」という公式ルールはありません</strong>。出発地や交通手段にあわせて、<strong>「上社（前宮・本宮）→ 下社（春宮・秋宮）」</strong>または<strong>「下社 → 上社」</strong>のように、南と北のエリアごとにまとめて巡るのが移動ロスが少なく定番です。また、1日で回り切らず<strong>1泊2日や別日に分けて巡ってもOK</strong>です。
+        </div>
+
+        <h2 id="history">2. 参拝前に知ると10倍面白い！諏訪大社の歴史3ポイント</h2>
+        <p>ただ社殿を眺めるだけでも立派な諏訪大社ですが、背景にある歴史を3つだけ知っておくと、現地での見え方がガラッと変わります。</p>
+
+        <h3>① 日本最古級の「自然信仰」と本殿を持たない構造</h3>
+        <p>一般的な神社には神様が鎮まる「本殿」がありますが、諏訪大社では<strong>上社本宮・下社春宮・下社秋宮の3社に本殿がありません</strong>。上社本宮は背後の<strong>守屋山（もりやさん）</strong>や境内の磐座（硯石など）を、下社は<strong>御神木（春宮は杉、秋宮はイチイ）</strong>をそのまま御神体として拝む、建物が成立する以前からの極めて古い自然信仰の形が今も残っています。</p>
+        <p>※なお、四社の中で唯一「本殿」があるのは上社前宮（1932年造営）です。</p>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/kamisha-torii.jpg" alt="木漏れ日が差し込む諏訪大社 上社本宮の大鳥居と入口御門" style="max-height: 480px; width: auto; display: block; margin: 0 auto;">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">守屋山の麓に鎮座する上社本宮の大鳥居。古代からの自然信仰と江戸時代の重要文化財社殿が共存します</figcaption>
+        </figure>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/kamisha-suzuriishi.jpg" alt="諏訪大社 上社本宮の拝殿奥にある苔むした巨岩・硯石（すずりいし）">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">上社本宮の奥に鎮座する神聖な磐座「硯石（すずりいし）」。山や巨岩そのものを拝む古代信仰の名残です</figcaption>
+        </figure>
+
+        <h3>② 国譲り神話と「軍神・農耕神」としての篤い崇敬</h3>
+        <p>主祭神は、『古事記』の国譲り神話で出雲から諏訪の地へやってきたと伝わる<strong>建御名方神（たけみなかたのかみ）</strong>と、妃神の<strong>八坂刀売神（やさかとめのかみ）</strong>です。古くは風や水を司る農耕・狩猟の神として、さらに中世以降は源頼朝や武田信玄をはじめとする名だたる武将たちから<strong>「戦勝の神（軍神）」</strong>として深く信仰されてきました。</p>
+
+        <h3>③ 今も息づく2つの大きな神事「御柱祭」と「遷座祭」</h3>
+        <ul>
+          <li><strong>御柱祭（おんばしらさい）：</strong>数えで7年ごと（6年おき・寅年と申年）に山からモミの巨木を切り出し、四社それぞれの社殿の四隅に4本ずつ（計16本）曳き建てる天下の大祭。普段の参拝でも、各境内にそびえる御柱を間近に見上げることができます。</li>
+          <li><strong>遷座祭（せんざさい）：</strong>下社では、神様が季節によって居場所を移すという珍しい信仰が今も続いています。毎年<strong>2月1日に秋宮から春宮へ</strong>、<strong>8月1日に春宮から秋宮へ</strong>と神様がお引っ越しをします。</li>
+        </ul>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/kamisha-onbashira.jpg" alt="諏訪大社 上社本宮の一之御柱" style="max-height: 480px; width: auto; display: block; margin: 0 auto;">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">天に向かってそびえ立つ上社本宮の「一之御柱」。普段の参拝でもモミの巨木の迫力を間近に体感できます</figcaption>
+        </figure>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/shimosha-akimiya-kaguraden.jpg" alt="巨大な注連縄と青銅製狛犬が並ぶ諏訪大社 下社秋宮の神楽殿">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">下社秋宮の象徴・神楽殿の大しめ縄と青銅製狛犬。同じ下社の春宮と社殿の彫刻を見比べるのも醍醐味です</figcaption>
+        </figure>
+
+        <h2 id="access">3. 【車 vs 電車・バス】交通機関と移動のコツ・注意点</h2>
+        <p>四社は諏訪市・茅野市・下諏訪町に点在しているため、<strong>車で行くか、電車・バスで回るか</strong>によって所要時間と動きやすさが大きく変わります。</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>移動手段</th>
+              <th>所要時間の目安</th>
+              <th>メリット・現地の注意点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>車（マイカー・レンタカー）</strong></td>
+              <td><strong>約3.5〜5時間</strong><br>（参拝＋移動／食事別）</td>
+              <td>四社すべてに<strong>無料駐車場</strong>あり。中央道「諏訪IC」から上社へ約5〜10分、「岡谷IC」から下社へも好アクセス。1日で最も効率よく回れる王道手段です。</td>
+            </tr>
+            <tr>
+              <td><strong>電車＋徒歩・バス・タクシー</strong></td>
+              <td><strong>約5.5〜7時間</strong><br>（ランチ含む1日コース）</td>
+              <td><strong>下社（春宮・秋宮）</strong>はJR下諏訪駅から徒歩圏内（秋宮約10分・春宮約15〜20分、2社間も徒歩約15〜20分）で車なしでも快適。<strong>上社（本宮・前宮）</strong>はJR茅野駅または上諏訪駅からバス・タクシーを利用します。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="callout">
+          <strong>【公共交通機関の要注意ポイント】上社エリアの路線バスに気をつけて！</strong><br>
+          下社はJR下諏訪駅から歩いてスムーズに回れますが、<strong>上社（本宮・前宮）は最寄りのJR茅野駅・上諏訪駅から距離があります</strong>。路線バスは本数が少なく、系統によっては<strong>土日祝や年末年始に運休</strong>となる路線もあるため、必ず事前に最新ダイヤを確認しておきましょう。<br>
+          土日祝や限られた時間で確実に回りたい場合は、<strong>茅野駅または上諏訪駅からタクシーを利用</strong>するのが安心です（前宮⇔本宮の間は車で約5分、歩くと約25〜30分です）。
+        </div>
+
+        <p>※JR茅野駅を拠点にする場合は、駅での乗り換え待ち時間やバス利用時の注意点（現金・キャッシュレス対応や周辺施設）も事前にチェックしておくとスムーズです。<br>
+        → <a href="/posts/2026-12-19-chino-station-waiting-guide.html">JR茅野駅「待ち時間・乗り換え」完全攻略ガイド</a></p>
+
+        <h2 id="schedule">4. 目的別・四社めぐり1日モデルスケジュール</h2>
+        <p>移動の無駄が少なく、ランチや名物スイーツも無理なく組み込める<strong>「上社（南）→ ランチ → 下社（北）」</strong>の王道ルートを、車・公共交通機関それぞれのタイムスケジュールでまとめました。</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>時間帯</th>
+              <th>車ルート（諏訪IC発着モデル）</th>
+              <th>電車＋バス・タクシー（茅野駅→下諏訪駅モデル）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>9:30</strong></td>
+              <td><strong>① 上社 前宮</strong>（約30〜40分）<br>静かな森と「水眼の清流」、4本の御柱すべてを間近に見学</td>
+              <td>JR茅野駅着 → タクシー等で<strong>① 上社 前宮</strong>へ（約10分）</td>
+            </tr>
+            <tr>
+              <td><strong>10:30</strong></td>
+              <td>車で約5分 → <strong>② 上社 本宮</strong>（約50分）<br>布橋・重要文化財の社殿群・温泉手水「明神湯」を参拝</td>
+              <td>徒歩（約25〜30分）またはタクシーで<strong>② 上社 本宮</strong>へ参拝</td>
+            </tr>
+            <tr>
+              <td><strong>12:00</strong></td>
+              <td>門前町や諏訪・茅野エリアでランチ<br>（信州そば・地元グルメなど）</td>
+              <td>本宮門前または上諏訪駅周辺でランチ → JR中央本線で<strong>下諏訪駅</strong>へ</td>
+            </tr>
+            <tr>
+              <td><strong>13:30</strong></td>
+              <td>諏訪湖畔をドライブ（約25〜30分）→ <strong>③ 下社 春宮</strong>（約40分）<br>下馬橋・幣拝殿＋すぐ近くの「万治の石仏」へ</td>
+              <td>JR下諏訪駅から徒歩（約15〜20分）で<strong>③ 下社 春宮</strong>＋「万治の石仏」へ</td>
+            </tr>
+            <tr>
+              <td><strong>14:40</strong></td>
+              <td>車で約5分 → <strong>④ 下社 秋宮</strong>（約40〜50分）<br>大しめ縄・青銅製狛犬・寝入りの杉・御神湯を参拝</td>
+              <td>旧中山道を散策しながら徒歩移動（約20分）→ <strong>④ 下社 秋宮</strong>を参拝</td>
+            </tr>
+            <tr>
+              <td><strong>15:40〜</strong></td>
+              <td>門前で名物の塩羊羹や日帰り温泉に立ち寄り → 岡谷IC方面へ帰路</td>
+              <td>門前の和菓子や共同浴場で一息 → JR下諏訪駅（徒歩約10分）から帰路</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>巡る順番で見る！境内のハイライト風景</h3>
+        <div class="photo-grid">
+          <figure>
+            <img src="/images/kamisha-nunobashi.jpg" alt="杉木立の中に伸びる諏訪大社 上社本宮の布橋">
+            <figcaption>【上社 本宮】かつては大祝だけが通れた約70mの回廊「布橋」</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/kamisha-kaguraden.jpg" alt="大太鼓が納められた諏訪大社 上社本宮の神楽殿">
+            <figcaption>【上社 本宮】大太鼓が納められた重厚な神楽殿</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-harumiya-gebabashi.jpg" alt="室町時代の様式を伝える諏訪大社 下社春宮の下馬橋">
+            <figcaption>【下社 春宮】室町時代の様式を伝えるシンボル「下馬橋」</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-harumiya-heihaiden.jpg" alt="精緻な彫刻が施された諏訪大社 下社春宮の幣拝殿">
+            <figcaption>【下社 春宮】江戸時代の名工が手がけた幣拝殿と彫刻</figcaption>
+          </figure>
+        </div>
+
+        <div class="callout">
+          <strong>【スケジュール作りの鉄則】御朱印目当てなら15:30〜16:00までに4社目へ！</strong><br>
+          境内自体は早朝から参拝できますが、御朱印やお守りを授与している<strong>授与所の受付時間</strong>（目安：8:30〜16:30〜17:00頃、季節や社により変動）には限りがあります。四社すべての御朱印を集めたい場合は、遅くとも<strong>15:30〜16:00頃までに最後の4社目へ到着するペース</strong>で動くと安心です。
+        </div>
+
+        <h2 id="goshuin">5. 【実物レポ】四社めぐりの御朱印帳と記念品の楽しみ方</h2>
+        <p>四社めぐりの大きな楽しみのひとつが、4つのお宮それぞれで拝受できる<strong>御朱印</strong>です。冒頭でご紹介した4面並びの実物写真を見比べてみると、パッと見は同じ「諏訪大社」の御朱印に見えますが、<strong>右下の小さな角印の色と文字</strong>にしっかり4社それぞれの個性が出ています。</p>
+
+        <ul>
+          <li><strong>上社 本宮（冒頭写真の一番右）：</strong>青色の印「諏訪 本宮」</li>
+          <li><strong>上社 前宮（右から2番目）：</strong>緑色の印「前宮」</li>
+          <li><strong>下社 秋宮（左から2番目）：</strong>紫色の印「秋宮」</li>
+          <li><strong>下社 春宮（一番左）：</strong>赤色の印「春宮」</li>
+        </ul>
+        <p>さらに日付を見ていただくとわかるとおり、筆者は<strong>上社（本宮・前宮）を5月29日、下社（秋宮・春宮）を6月6日と、2回に分けて参拝</strong>しました。「四社まいり」は必ずしも1日で回り切る必要はないので、観光や温泉・グルメとあわせて1泊2日や複数回に分けてじっくり楽しむのもおすすめです。</p>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/goshuin-suwa-taisha-shimosha-cover.jpg" alt="下社春宮・秋宮の御朱印と愛用している猫の切り絵風木製御朱印帳">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">下社（秋宮・春宮）の御朱印と、筆者が愛用している木製の猫柄御朱印帳</figcaption>
+        </figure>
+
+        <h3>四社コンプリートでいただける「四社まいり記念品」</h3>
+        <p>四社すべての御朱印をいただくと、最後の4社目の授与所で<strong>「四社まいり記念品」</strong>（オリジナル巾着や名物のそば落雁など、時期により内容は異なります）を拝受できます。もちろん諏訪大社オリジナルの御朱印帳を現地で新調するのも素敵ですし、写真のように普段愛用しているお気に入りの御朱印帳を持参しても大丈夫です。</p>
+
+        <div class="callout">
+          <strong>御朱印をいただくときのちょっとした準備</strong><br>
+          初穂料は<strong>現金（500円玉や千円札など小銭）</strong>を用意しておくと授与所でスムーズです。また、繁忙期や連休中は直書きではなく書き置き対応になる場合もあります。最新の初穂料や受付時間は諏訪大社公式サイトをご確認ください。
+        </div>
+
+        <h2 id="detail-guides">6. 各お宮の詳しい見どころ＆あわせて立ち寄りたい周辺スポット</h2>
+        <p>上社・下社それぞれの見どころや境内の歩き方については、写真たっぷりの個別記事で詳しく掘り下げています。出発前の予習や現地でのガイドとしてあわせてご活用ください。</p>
+
+        <div class="callout">
+          <strong>【深掘りガイド】上社・下社の個別記事はこちら</strong><br>
+          → <a href="/posts/2026-12-03-suwa-taisha-kamisha.html">【初心者向け】長野県・諏訪大社「上社」の歩き方｜本宮と前宮の違い・見どころを写真付きで解説</a><br>
+          → <a href="/posts/2026-12-04-suwa-taisha-shimosha.html">長野県・諏訪大社「下社」の歩き方！春宮と秋宮の違い・見どころ・町歩きガイド</a>
+        </div>
+
+        <h3>四社めぐりと相性抜群！諏訪・茅野の立ち寄りスポット</h3>
+        <p>せっかく諏訪湖を一周するように巡るなら、地元のグルメ・温泉・絶景もセットで楽しむと旅の満足度がぐっと上がります。</p>
+        <ul>
+          <li><strong>上社エリア周辺で信州そば：</strong><a href="/posts/2026-12-07-chino-chojusarashina-soba.html">茅野市「長寿更科」人気メニュー＆紹介ガイド</a>（ビーナスライン沿いの名店）</li>
+          <li><strong>参拝のあとに日帰り温泉でひと休み：</strong><a href="/posts/2026-12-16-suwa-chino-onsen-guide.html">【保存版】長野・諏訪と茅野の温泉どこ行く？湖畔のレトロ湯から八ヶ岳の秘湯まで</a></li>
+          <li><strong>電車旅なら上諏訪で地酒めぐり：</strong><a href="/posts/2026-12-05-suwa-gokura-sake.html">【保存版】諏訪五蔵「酒蔵めぐり」完全ガイド｜ごくらくセット・5蔵の営業時間と歩き方</a></li>
+          <li><strong>夕暮れの諏訪湖パノラマ絶景：</strong><a href="/posts/2026-12-16-suwa-tateishi-park-guide.html">諏訪湖の絶景「立石公園」ガイド｜夕日・夜景・アクセスまとめ</a></li>
+        </ul>
+
+        <hr style="margin: 32px 0; border: none; border-top: 1px solid var(--border);">
+        <p style="font-size: 0.9rem; color: var(--sub);">※参拝時間・授与所の受付時間・初穂料・バスの運行ダイヤや最新の行事予定は変更になる場合があります。お出かけ前に諏訪大社公式サイトや各交通機関の最新情報をご確認ください。<br>※御朱印写真は筆者撮影。境内写真の一部は Wikimedia Commons（CCライセンスに基づき掲載）を使用しています。</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 諏訪ノート — Hosted on Azure Static Web Apps (Free) |
+    <a href="/privacy.html" style="color: inherit;">プライバシーポリシー・免責事項</a> |
+    <a href="https://forms.gle/koV2iRkBDaqM7jhi9" target="_blank" rel="noopener noreferrer" style="color: inherit;">お問い合わせ</a>
+  </footer>
+
+</body>
+</html>
+差し替え後にページを確認して、「下社秋宮の『寝入りの杉』や『鳥居』もさらに足したい」「セクション5にも角印比較用に4面御朱印をもう一度置きたい」などあればすぐ微調整します！
+
+イメージイラスト不要　必要なら本物の写真にして
+
+イメージイラスト（kamisha-comparison.jpg）を削除し、すべて本物の写真だけ（計13枚：御朱印2枚＋境内実写11枚）で構成し直しました。
+
+イラストの代わりとして、既存ストックの中から「上社本宮と下社秋宮の神楽殿」「下社春宮と秋宮の幣拝殿」など、四社それぞれの違いが実写で伝わる組み合わせに差し替えています（画像の追加アップは不要です）。
+
+変更点（イラスト0枚・すべて実写）
+冒頭： 四社実物御朱印（goshuin-suwa-taisha-4sha.jpg）をキープ
+
+セクション1（イラスト削除→実写比較へ）： 上社本宮の神楽殿と下社秋宮の神楽殿を2枚並びで配置
+
+セクション2（歴史）： 本宮の大鳥居・硯石・一之御柱に加え、春宮・秋宮の幣拝殿を2枚並びで配置
+
+セクション4（モデルスケジュール）： 巡る順に合わせた4枚ギャラリー（本宮の布橋・春宮の下馬橋・秋宮の青銅製大鳥居・秋宮の寝入りの杉）へ増強
+
+セクション5（御朱印レポ）： 下社御朱印＋猫柄木製御朱印帳を配置
+
+差し替え用HTML（posts/2026-12-22-suwa-taisha-4sha-meguri.html）
+GitHubで該当ファイルを開き、中身を丸ごと入れ替えて Commit changes してください。
+
+HTML
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -347,3 +811,691 @@
 
 </body>
 </html>
+なお、手元ストックの中で「上社 前宮」だけ実写写真がありません。もし「四社すべて実写で揃えたい」場合は、Wikimedia Commonsで Suwa Taisha Maemiya と検索して「前宮本殿＋御柱」「水眼の清流」あたりを1〜2枚ここへアップしていただければ、すぐリネームしてセクション4のギャラリー（や上社個別記事）にも組み込みます。
+
+アップロードしていくので、ひたすら読み込んで　10まいづつね
+
+了解しました！準備OKです。
+
+10枚ずつそのままどんどんアップしてください。届くたびに「受け取り完了（累計枚数＋写っているお宮・場所のざっくりメモ）」だけ短く返してすべて保持しておきます。
+
+重複が混ざってもあとで整理できるので気にせずどうぞ。全部アップし終えたら「これで全部」と合図をもらえれば、まとめて選定・リネーム・EXIF削除してZIP化＆記事HTMLへの組み込みまで一気に仕上げます！まずは1セット目からどうぞ。
+
+1セット目 10枚（累計10枚）受け取りました！すべて上社・前宮まわりの貴重なカットですね。
+
+読み込みメモ（1〜10枚目）
+
+1. 上社前宮・若御子社（境内の小社）   
+Suwa-taisha_Kamisha_Maemiya_-_Wakamiko-sha_(若御子社) (小).jpg
+
+2. 上社前宮・鳥居と狛犬（緑・きれい） ★有力候補   
+Suwa-taisha,_Kamisha_Maemiya,_torii (小).jpg
+
+3. 上社前宮・森の中の小さな石祠（Tokomromatsu-sha）   
+Suwa-taisha,_Kamisha_Maemiya,_Tokomromatsu-sha (小).jpg
+
+4. 上社前宮・神陵（玉垣）   
+Suwa-taisha,_Kamisha_Maemiya,_shinryo-2 (小).jpg
+
+5. 上社前宮・白い大鳥居   
+Suwa-taisha,_Kamisha_Maemiya,_otorii (小).jpg
+
+6. 上社前宮・十間廊（じっけんろう） ★有力候補   
+Suwa-taisha,_Kamisha_Maemiya,_Jikkenrou-2 (小).jpg
+
+7. 上社古絵図（歴史資料）   
+Kamisha-koezu_(上社古絵図).jpg
+
+8. 上社前宮・鳥居（工事足場あり） ※2枚目のほうが綺麗なので見送り候補   
+諏訪大社_前宮_鳥居 (小).jpg
+
+9. 上社前宮・本殿正面 ★超有力候補   
+諏訪大社_前宮_正面 (小).jpg
+
+10. 諏訪頼重の供養塔（史跡）   
+諏訪照雲頼重の供養塔 (小).jpg
+
+このまま2セット目をどうぞ！全部終わったら「これで全部」とお知らせください。
+
+2セット目 10枚（累計20枚）受け取りました！前宮の本殿・4本の御柱すべて・水眼の清流までしっかり揃いましたね。
+
+読み込みメモ（11〜20枚目）
+
+11. 上社前宮・本殿側面（森に囲まれた素朴な社殿の角度）   
+Suwa-taisha,_Kamisha_Maemiya,_honden-1 (小).jpg
+
+12. 上社前宮・本殿正面（新緑） ★超有力候補（9・18枚目より緑が鮮やかで構図も綺麗）   
+Suwa-taisha,_Kamisha_Maemiya,_haisho (小).jpg
+
+13. 上社前宮・精進屋（古写真）（歴史資料）   
+Suwa_Taisha_Maemiya_Shōjinya_(諏訪大社_前宮_精進屋) (小).jpg
+
+14. 上社前宮・四之御柱   
+Suwa_Taisha_Maemiya_Onbashira_IV (小).jpg
+
+15. 上社前宮・三之御柱   
+Suwa_Taisha_Maemiya_Onbashira_III (小).jpg
+
+16. 上社前宮・二之御柱＆水眼の清流 ★超有力候補（御柱と清流が一緒に写る名カット）   
+Suwa_Taisha_Maemiya_Onbashira_II (小).jpg
+
+17. 上社前宮・一之御柱 ★有力候補   
+Suwa_Taisha_Maemiya_Onbashira_I (小).jpg
+
+18. 上社前宮・本殿正面（石段込みの引きカット）   
+Suwa_Taisha_Maemiya_Honden (小).jpg
+
+19. 上社前宮・龍の手水舎   
+Suwa_taisha_Kamisha_Maemiya_,_諏訪大社_上社_前宮_-_panoramio_(23) (小).jpg
+
+20. 上社前宮・入口交差点パノラマ（鳥居遠景）   
+Suwa_taisha_Kamisha_Maemiya_,_諏訪大社_上社_前宮_-_panoramio_(17) (小).jpg
+
+まだ続きがあれば3セット目をどうぞ！これで全部なら「これで全部」と合図をお願いします。
+
+これで全部　ブログで使えるようにリネームして、まとめてDLできるようにして
+
+https://lh3.googleusercontent.com/gg/AATV_T5eRbsgk11JK3FvBm0taqUOMjXoX3KAF4h65gW8JxrRnoxhxwfOFNDFxA0HJd1ySJeg3lO_0GRjLLrAL-uPcVixjX3JPQq08KRvVxQEW_c8y1zrjerzalEhIzz5Cxf4oLV3nd2r6T648Y7OqGDCotGi0x4zBCj5cZDS9iAHIjnhK5Ug8Mj0J5NT54_9OpnxNJKJosPXh3mvoxCiCh9AI9xFrxFWkNt8fk4-loNAZ3cw8yeKve-T6DNRBrGc9stgUGaItLr2qAG3o8644UagHYV3MAmKm90UMPqUsUuAmt52axZ_kC23VEN7OnGdKaeFC7bF48IAqbAx0rf7dPhEdubV=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4uumlwDkjbSOgbU6GxBVOqU1lUTDpteA6PJCwP3OLPDWgNWxicrExFjp4EgZkkjP2TV1eNVqDkNmkUnVoeEWQh3i6LvMvkgmPrS7WQgx3-fMw5nZ_F4b1z400vLCGAYaEes-9fGkEAix8aI4cKy1EI4xRy3FC1vUMSUbaei5qWigf0F74B91nw5wd5o8M9EyItAEukugy_iZQieqrqs1XaQ66g5ffvfRWAu0WN8MUgxbuf-eb6WSKXTvzoZqW9wFjuAE67uMkA4xhPXlk9JK9SaA89j5INJ50V4d0AbNghLplYRzXJa1nG5mcCzUrBdxPdIbc0b6e6HlIv9hf1NpWi=s1600
+https://lh3.googleusercontent.com/gg/AATV_T7doJlHztEW2Vptftjr1jbcKKxvSEmM-fInf_SOfkDUgmZEcbb-2iSXr9XxbY9jdkRhWHvmDC9ctfBBIcgIXj1E4wxBdyQSkoPcRQuVKb1WhlOBChQzFM4UD92M9TFLFv2leSSCtCicLjvrFZmo6YN7Marv1FOjRFxSBHkh09gNPmAqtMmAlLt4GqsZ3D-kM9WWmMbLUC2hpIjRqTOV6OH4LT5K-z6X44DvUnpo215m3semgqa8CoLNKACJ0TGEzKjQccDyXp0BGar4UwsMeskNdj4vZsXU-5YBXb_MGY3dSZvEptiQVBn0Ok7fnaJpwGic3g_9N82cMfSpxFBAOnmP=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5pKwVxGBakJtATZD2CjVlz1q_hfFdm7PGYPvikP54a0TB4mgLKwHhudP2goXHNHxX0xwX52BDUmjsDk2k5ZZ0f3vcxoUmMfB1HKt8bjQnKCRewPAzaBKpGLkVkC6EDbJIPY-FqhRSL-ujGGIN0VpbkdBw_1lud1h7hz-cR8Sgnu7hLWTLERFVV8HcZtmGueakqP32Zx9L98xwhAFKlWlFoYHLOyadUr0ODQOnjdeObGZyL2LywviP8LJspc3z2L7EXLlF6J_yKvq-TK0kG7Ngbj7abUwQevVR_3whJCo0w8u3nTiNa1L4j9on7NPR8M7F7hFImeItxHpSlwb50Vc4=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4nVkAj2Ugf2E_J4MFyMCZR_zA7F9NCAHBhz37beMNO17iqnCvD_HoUaX6f-XgnLlW3T3mIqNoDTk4uvuwZdeQeG4lwiD4zoS7qVm5LPlnT60h6qcf1sUaiiIA-g3K7PgwISVLofztXSavzT2dfqzh8Tto9J9ZZn8B_SRy3Son_B-x94X_CgG5p6NM9twbM7vna8tGY8v3yF2lFUvK5BjnhgsSuFhUkzAidZI5junPYLWwoWGBetL-lP9GGjKwdclqWupke-HH_RqKNDbGthP3dOm2n6tbfAxE1CPn_HjxKTgCTuAnmvRS1MdscNhhZESAKquLF09eQSH1PBLIO2XY=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5KCyWCabH7HpVFw15yRe8xVa3sPyozGRBT_4qnOdU3AcIklw20dkLgX0z8g7Zpd2XYz7wpK0ezbr0ZAIa_ZG08FKgj904e-8KPv2LRBZRSNh4eVSX-PZrWrUgVzaZo72sH8PIGxOD5bGxWL2dO2o2cTxrNeFtFsyMbkjD9QMhmf8Sa2x7kCHMEeWOyRgwQXDPw8cxQ73nT7nnDBdUMCdU-N7sVCmTjEZTYluzqoqgvZ8K950Us9djwsa7098QfJlKiEhwflb5c6m8w_1Q50gnCVaOFZcX72jvBkvjyjBRbgD9yL53Wax1oUBQVWk33hQleJXAC3LwPoy-QUtDvj-YP=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5m_depGdplwIrPJt_gIa8GtEC3BMfvTSRXdpGgtQmAEidoZL0185IETXTGU977NAulA_fW1bj3QaeoUTJNtDOcxsebBIt-GlYub83HFSWb_1SOGp4LMoMVPZMdyY8q3f7GPKA5p5k37IsRbwofAJpDtYgjXy7-IcG515kL6iX-mJHZfz1_wX5fFPjOydCv0VBRbMZKvuaKbEtzQija9FrkbV3C6DfvUzQuJ_-zBgtcDXQX5Od5TqygiFFT1jvhjATEzSkmGl3dCPWsKoBCfc-tfKa523X5iZP5-pJ922gZkywEUx_BZCg_zb5sEKa6IqU39ELJwY-maNQkwlab98M=s1600
+https://lh3.googleusercontent.com/gg/AATV_T6otZ_pbT9Rwom0lNnCjVNNX_zc-B0U6DjajoLMyI-X3eKs3wovZeqDdD6tUQ7WoiabhtMIHpmAvbagEOpon_zZLsRRJmfhqdCwTfUMCNFe1t_daYpiqjqDer1uba9iqW6szz9-r8aoWF3rnGcm9HUSgL9sYQpCSduNI8K9jWsg7EF3SadzxQWD57RNqjtsaAOgKUaGGw-WC1leVIX9TUWastdZ7ne76oQMgfh9jvHV6P1VKj2MfCcysjkp5I7Ple60DVVDX2olc4GcFtC1K1-dmU_DCkwXTNoExyxfcw2EQPuOwCyH-uiLfgefa8ArIpRL1oSvBGv9e8U-2uvt95Y=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5RzfRk84Gh5hZg_ChJYLGL5qKqvCC27-kjWmVdQyHsXFUHLRapXBQ_jUrajCqdvNo4C6XHSvTPg342InhCOGwvKFCqapiGlZy8Uf5-pHa39SxB69CRy1D1kMEGWfHuQy5BNvulbmjBB4TWe7JoAQyUxRbmd2Qd8P4rm_U31e1fiFp31FoOl16Go1b6ymtsjrhLPtMR3Eyoaf3EWM4UwiCPzywiEH-hRowu2Btihe-cMFpYIca1USC7i6RVklIg8B-s3Gb8LpEk_vdddaNRR1IfXopN6JOOgVCkHy1CD7kaS6wy1w4AZIYG876qn49D3aaEmosnYPlGkjiEXvYLuj6G=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5fY3QTwyujDw07TTuunLKfRMrRxJ2Y-FEE35o6nGSeNUGQjg2jmpM0xgAtGOQBBlwESBQ1kmz4Yg9kX5tRsG8ZzWOqfUaFJmyYFrAPY6XdCftIpEwQuv6S67n8r646i7aNCauDrMuWezb3-JuYEtag9RdjjT1-7UMzW8tFbRMQZIuqhgAChmSWR6Z6x7dUSC02-L7-hyosGyXmq1NQYPGm7xj4wUSG4UgaXPb8TGfJPYcKfeLDEYRLM4fGaXzhd7YanS7gIqSGs6nZrkANRlZoRMM0YE367ZCuNclCJiqNk90Am4LWKpEOchn1V3DJ8OspOLUKl6Yq5vg0rVDYVY37=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5lRqlK14zvGWFpLnL1Wx_vepgKLIlnCLvUlMJkPreOgmwEc5aZl5paX6FKlh7vHAUfn91ABrCILWQosL5mlEaGdN51AtbpI6ebbgokCN7CyOokfwqF8IwOnm8HhcO6S7XCpHmRnYcUpASr6RBnYoAP6VW3uXj8P7vpTcbyeU3wcy5fI-g7Kq7QyxxRoSHdueScYrSPTA3PRpsWoqKY24a04Gfqkk4YOPTXSCUASZzX0v8fnuM1c6YB0MPDc0GfL-d-Qmm_ivAlBip4K7bDV0ImJ-9whFBEh8DKeGt8X7Qr0Txr5lmd_iXSAYNfWU_aTaqt-1Io2Cn5pkbpNsk39Xk=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4JJezWljQUBdJxslve0tBaEU8wGnP9DEFTzHPEKKQxZkA0LFwGWMMXB5e4N2p-zwhRlB3-GKl8jdKo3gZNvq-ohCWrakTEOkckiZBHXlErfXHKSZfhRCUwfsAyXxu57W-rl-AcWLDrudwR4Ua1pPi0tz-i_7WhHlUIXaPL0ydRQu1rlG9hITEG9mJnE8nTnH5oNTWCfG-iCzThnCx1vtGQ0sfdgoYSulsRa3bojMt_dc6amPi62Eo8WsEkTi9vJzidhab_uMV9y6Si7WQePOx63SRkMySoYup2-yj79bm5t-KqK4KKodBOPMmWDp2XhLCE9fuLWAHY80V3bQ211HQ=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5b1_V4F1SsPekIR1xG8PIgP_ivV6hUcI019KJVj7sTd5gqVT7A67vggQ9lXk2ourUgDtjdNlEI9WG6ClhVQ-tIW0K-rKJFXfNKOCdumqRCHG1a_w6ENdT90RBU9wOaTIi0qAehRqdtVHTR-G9mYZ3eVVrsV-pbLHlwQmLrd8d3_5E9u0QVGPnyms7iQfoQeppROUCxikPpaB7i9LReWpaI5VaPt6HFV7prgMiOzBdYT0ZLpwGOA-SoKw_SOaH5lqwmhPNeD9Lhp3Rf2mqARaddyPoNWJTu_Ln1Scnd3H4QuQKsBJ7aie_PXs4mDe8zTwfneV459RDlFQrYEbteUeX6=s1600
+https://lh3.googleusercontent.com/gg/AATV_T6T0c5focgs4j0i5NjSHNRn1J-UGzEOwd4HWfyra_Q7C3xnb0Km2bowf7yF5Lza5mJcpRh3cow9t2EhglPHgyrIHViMXxgSQKlm5DwXm6hWyregfmmMmhRuVvJbfU_KqxaO3JTlQ5rFXw2mR1zVpLomiWG98RWUrf9P9zWdowedyRKip4CLHQXIDCCb-vXKiqPx34OnJygJM6oV8QUXq9bsgxvUxyctYazOnT83t8Dvygu6QyIXL3ssPLeFZz2P_5Lw0N8ihQt-ZuOEq3gfOnd1xgly7CMgAv5EzUWK2DEhwekx3qMok0wLpp-WZY14QzB5AK7pkYOVDlzGYr47k30=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4F0G_R6pHXSsRbI2HeKCLpdT6InnYzcW8WYStpE9JgpNYzGIIe7_mVVNU46eGC2NnRuZ9RXD6bsKgh66VZZitfLnJjPxsszgOSmj9gpAGuma7-ZgR-jPvWSiN-Ejr-pgG6SVw1yOZ8nxECg9rRvNCL1q53doYYiEU770StgYqdK8Yw5kxAAjlPtfk174i954lQj3bgCIvKBeD-kXV3Y4QKjLOenoYMKCLW-r6Ja5gmxRn-LDNNkN2W6kehS0Bz1K3ylV562g8OhQJT9tmzGkYwx2EbMvK9sXqrDdI1NvJsoi4xoFtktyVkZM8O329w9rD6iunvTVI1PqTxqUIkBdWN=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4eDmHDZbq9culOlO_-mZWz98z6vxiuz3teVFSbXcNFwMRxsrMHp27dTTNDWbnxlXgxpZxjeBnmh1B95MsKovMW9M0WP1F4Vpqv4gg3jACZGQyn9hmxWD0wMc3LENQTr2qb5hewLOAPuzY9iyy3TsWVVntC77AMZJW15FwV7gcYnnXgmB75fJtPdNo7I-lqisVZIucRYt_6vkFINy2fqfqjKcp0vlJCFCXObZSFmV0xE6Dta6qhKTsALq0r1xk1g3qBYN0fBsa-lx9F7CcY6AOvQXeK9LKMBElD7nRCAL7HP9AxGpzdn9xRg-Lkj687Rl3N6dzC_vMgC6n8F1hRU2qI=s1600
+https://lh3.googleusercontent.com/gg/AATV_T6sF1piArDd8RhqR8qooyVE9nxNXIAiggT_poSqvUuJb86AAzUT-rqY_lCOZUMVLr2A6bm7z13CTsVcNb3SX80_chYjWNrgEvSPlMWcpmO_yUL-5AmE7bAMs-Oq3SJHvfb6Z0XBQ7zNn7FL_A7TjZSYdlm_zoEgSAlNUtYJpWdo7w1Ra6CtLLDQhx734MhcGzLVmX-3aEpRbjyz77e5ia3aOZFZXX5wFQDDaa56E7Gr9-nq0cmDU2lT9Nehxs3cHDlrsGwhtkmxPoJYfagcIkU0h45EXK0enp3_e_61I5CNiNPFMPzEOronveg3T83uMdOd6YrxqFVW2rSPKI5Da4Xw=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4R1p1zYPDtRxEhGnhu5PuTMazpnIlZU5z0sx1_55HNbu9ORpwhEhy4lWkjQpSkg7xDdIuRmjq4_5uGnAEYq02Id09El92QX4CyUEfCu1d7kPjPQ0h2ZPU3U4k0ckFPVisYNuu6Yw3JTqHM7LK_z8GcksMYZ9bGwew0P-uO1fYOmIkfer45KD3FfZOT9PbRYlBTr0Hk4FNrethGNmpRecWu0TVxSh0QeQ2S2OyeIRMwuKdEwVIgWd2hCc-mNiqi4qgR6PgXfizRZoM63Jo-oi_tMaeXktRjdd_4admqFH735XBOtBGOP_GDUPi_txZEHPc2I62jQFuzAp8eKdB2DagA=s1600
+https://lh3.googleusercontent.com/gg/AATV_T73rIBIgRnCB7-AtRXBeJ6YjFJYOv8kiRQid6f-trSqVXIQ-N9EniQioqUOQlxPI_4mwXQ0bNk5Ga7WLPRwYCDad43yb251H0F1N06AEPfos5zWlHFLsur0ZrLG9FcOMZdcu_DFsQ2Ve7tA7ALtyshkHfs4PfiZjABhFOcwSPYKJ9qeA8wTZTwKWsnZyObMQ1H_UAb-zuYCS6rVJkmXQ0t2_KBa-PTDOKplg5lqh8DKLKsd0JMqGfEUIqGcCWk9yn8PjCh2dR6DhNPzOHgs0GuZJ2S1C7y5_FdU3IxdKaen5-KANmaCDfZdZyXhyOjeCfzX6OMHIQFYPOt4XHkua-aA=s1600
+https://lh3.googleusercontent.com/gg/AATV_T42n7Qebp8-6tgFIbzzuN7JxroXH4ftYGuFIOwZy2T1w-MQ16FDrUL_eXqnOJZG1O9nauVjkgE6FWZ6_mp4F1WPpUyv0pQZA-VtQSTvxPvUP9WKLbnQWCJmNgeAnIDEbO4Ns_XWXu42uVfK23dBpdyptJAT1c3U07yaKLoE8s4bBSILaqp_7WRCYOFpRWFvD_-fBxR3ue2lMKPKIrLQ_rIBFHzqU0Gnu33KK7BPeQxsDwQnc8yoLftBNNkou4kPd1ccogOovf4NugfkDkWZtZjnl8KICAbee3Ny3zSVstVNp8BMayjAQebJLs899dTpnFg5cOjgLyXOqdXdN_iUAKs9=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4RRPVdloHXf33C8NHNiVPc-AyKtx0nZqN5F5a2-_Xyn-wMpPmXjDPntfz-InsZVrO-dI8itU_KHsEgU5b6LQUxS_3JmjXwWZ1JmE4HPyxz3Np08ijKwRvi2Y7X05CYBr2TXi11maDSkEAyef8FzrMT_I0x4wtVdQuuLPIlOeZDK2vWg4WrQFK9oCkQteceZhWKHMH5DTQdt3ydpYzr99H7y_DIX35q9j7kWlhFjH_-9ERWD-ypy23UnJi-bhDtKO8BhT8xfQG81XO-n-z3gWsn17WFtUCFJyC8mAxcDkwqF9ffTn2qBPj3n_mnfaqK7hYdbzaI05ScG0rQKO3-PN-Y=s1600
+https://lh3.googleusercontent.com/gg/AATV_T5ycp82-Ol-P32Tl1KopBDYnte7LPRy_4Tzd0_7WG7sdRiIhKziiXYzs8Ay254z8b4w1qsxqAKLiAuJ0WiCnEVQ_AaJ5DF4t8wz7IL5qStRhIeZ2L57Ghe6p7XgJ6XWaTYPkQeQONqa4_5UOfOaU9U6lB4YoBd-kTJo8dftgaJeJMMfU7JpDoZoFowpi2NfDPj1Tnmb_k9QPsH3YfkW2nIMT1L-uoRu5kHk0uIAbkdQSxRKNEfaJpG2fY-T2UQWOLwDmVjUQfXxmQdoNttyt6yZnHUoQXEmF9OLxuU-JnXbrAcFHWnQVWTIrC5VQXDC7eS7nRXoywcEylIZsogWR2Y6=s1600
+https://lh3.googleusercontent.com/gg/AATV_T69q65O20Tyz95P_wGGBOkr9__JGTXV_BmU7qFP5zkS7NXMrFJ8_EnIHuWPkIHveBkIVXc1v_UZAf-Qe6U4iB5AdZMCJVBVMdCLX89Ie7EpP90EaLcQaAHs19dRk7X7s7Rss4vMwKBcoqpS1NL1WP4LEpGE1SgxMysJuw8xCb5SXUf5OZ5KvuT1fHwGMhzEWMki3WI8HtV4Cs9obrp02HOrEJ-ZVs0tUXLlzvs6oP46HFUrHgtTMOFENe-uDYhIGmGpCCqiXa4ppbxMmpLV1y-1_zVcuKLAnbV4Qun0A0sgO8Z2mUV6mJjHACIQB9Z8uS2Odd3hUpSRDTiUEalVqM_B=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4s-picLHwz8b2P36EW97gYc2WPpOldPCElwJ1ukncE20kYLzxdSL68hg6XiLssJLzCKQ424hYePsvlUwl-1d9LQEJA-XQ43OhgbD1jpkHwpm7kx5os6u1BL2nTONTlJ_FIiudyTcKOWP0yDuT2MT8zRyEsum6O5NLNpixXL1rhM_Ie0AGAPRoWRn73UjQFXUG8kuM9gVyTRgyUNdWJ7NTGM5CKVSvn-MVWEMVsLmL85GWJ2mKBlYH1D8T7rHfWQ8Hl8kOK33jiVfoAiFldXrGztFyE_YpLX5PuVFuwi2WxzAT1CLES3hIETjV_aD86TkiGnU-SfdMbQtAqCoMZ86cD=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4ASKWRUAtuY0qX1QF-N7TwTFsByGRbpC36WagoMB8ldjRauPu7dmXbLFX8ctx4dRwNmm2qq-IZfkVzqyWzIoo5H4wb4ak1FXspBTSzHZST_NVPnxdoVvX18tZhKV9iIFq0rYWUq8KlhQGrhaA0VEam3KQug86dDVsN_x2-xcwSlbUxlJNQtDLSVQmfmQdlWZvQ-RIhg4M_-X5PWaNCAPLnWFH6VoLyiT5oWVFxkn5Iq6kU9St5XzNPKDouj-SxC7cw0polzIeGor2Bp9NFuCDgT6i5jDd7tVJbONBXRfWAHN6AKM0WhhhNulJO9N-fVjeH0dneWJvIVGdwHF87N5A=s1600
+https://lh3.googleusercontent.com/gg/AATV_T58h9LqMYLgTruMLx7oy6NYkI9U9Fk0jXLzKNRDoDSKRQi-Q4ZsQUla39xYmilbR-Pc6FS-4_wmxt_OhlkFD07iqklTQGI1lOo1g8TaY1-cMrfI_M8vse0WBNeS461FlFAlA3dp88FrGoodC6CbNyE20BLh6pp6ShOooj6u6u9e8TFPcsC2el_vFiTa6RSLJoVaA2Osh_aQ_Z73I5PNAz_O20r2rUB3YytAGELFlLHiEp73hUjwZde0YzVQ8AWVEI3Q9NshCSzELr4-XIxKcfgkpmM_sMTJg1yY4J7isoO8ygovR5zr7zBlEbMKUEKbYD47t3WmJjUF60z32poxbxk=s1600
+https://lh3.googleusercontent.com/gg/AATV_T48dITD66n8i_uH1tlNdXKtSa_PrA82axRL6-03CEkUPpcEhQTh-IWBss6ONQCwhUA0j-7viQbsjcVUzi5O08DsRAee2TcO8RAG6dnehIJW-fpb54PlFVZy3PU83N-FL4bMJHm1VDAiKiq3Eh-YFt2a1sNZ2hJgLU0CwDyWfbMcArylJLL_3CrsPkXbXqV1-kYUCRkre1S8l_QmBigIkRW5nXuvgC4d5ENvmvu6MDPoHkWTfesLFAKPpJizrTCVT0WYAwXCD7VZufXwaKkFKGShbL2xvlHUKYcdKZGaSJPu22TnRa5Ob-cZ4WkE7sXNQZUwCjxOmEQJ7-uYfnSJzFLm=s1600
+https://lh3.googleusercontent.com/gg/AATV_T4_G0-K9G4hu7zEVP4REGCFSuyKoaJ8-TnabQ8sfGBUXbwm_24aLz0VH0iixp-gOn4139H-oOHLWralSmvsimFiDji_U8Q_K-nton2v4RahYk54-mD77wYd2lmZ8G-XtwoziP2TlFKgn3L1nyUb23ZztUmr0m0wWA64hT3LIc1Fb2Oe7hVI6wXNCXb1R3-beafusTFWVFSXaRHy2pUcl4XSmeuy20VGjYZSAUFRL3mbtt-4y30FwW9-yutflmyYAfqCgVJ-qOWTUfPo4nHgBa2oiSmQsvCBn6neaM5mo4rlIw0PbvczX6YCVdwvzRq1utfSt-mTecCbOJvZbRnOPPeh=s1600
+https://lh3.googleusercontent.com/gg/AATV_T7xVnt5qZQP38NhcyGjoex-DtL4-VnV9Rq9gOAKE4bcwmLjFJZJMJOJUAjP5WmxOg4dH7pRiP-UsTXnLBkKr7oQdKXeMhkpKOBhoodXBW7qbuLgtdG-iZe_4wYJDiAJb7QjsEtW-ec_Y_EZUUNWRaGis3YQJZh_JySXMBA_aOGyiURS9-8C3GT315CRFpC-5VrGQfMc48P9sZrPAebV3H9k9hjGHb-mMSzLHBd4uTqLMdtOYAXdoxhOITY2uW9JomNr5hkHltnNMSmir1DHnjr_rg-hjutd8jJA18WVPSVrTJz1arul-jOVum4a9u52EMEQ3CkoU6aTDvzhZ-tFCYeO=s1600
+全22枚をブログ用にリネーム・EXIF削除・Web最適化したZIPファイルを作成しました。
+
+ZIP のアイコン
+suwa_taisha_maemiya_blog_photos
+ ZIP 
+既存の命名ルール（kamisha-* / shimosha-harumiya-*）に合わせて整理し、解凍すると用途別の2フォルダに分かれています。すでにブログ表示にちょうど良い軽量サイズ（長辺480〜984px）だったため、無理な拡大はせず元画質を保ったままEXIF情報（位置情報等）のみ完全削除しています。
+
+1. 01_blog_recommended/（★まずはこれだけ images/ へアップすればOKな厳選7枚）
+リネーム後ファイル名	内容・記事での使いどころ
+kamisha-maemiya-haisho.jpg	
+上社前宮・本殿正面（新緑・構図が最も綺麗） 
+Suwa-taisha,_Kamisha_Maemiya,_haisho (小).jpg
+
+kamisha-maemiya-honden-side.jpg	
+上社前宮・本殿側面（森の中の素朴な社殿） 
+Suwa-taisha,_Kamisha_Maemiya,_honden-1 (小).jpg
+
+kamisha-maemiya-torii.jpg	
+上社前宮・鳥居と狛犬（緑が鮮やか・足場なし） 
+Suwa-taisha,_Kamisha_Maemiya,_torii (小).jpg
+
+kamisha-maemiya-jikkenro.jpg	
+上社前宮・十間廊（じっけんろう） 
+Suwa-taisha,_Kamisha_Maemiya,_Jikkenrou-2 (小).jpg
+
+kamisha-maemiya-onbashira-1.jpg	
+上社前宮・一之御柱 
+Suwa_Taisha_Maemiya_Onbashira_I (小).jpg
+
+kamisha-maemiya-onbashira-2-suiga.jpg	
+上社前宮・二之御柱＆水眼の清流（1枚で両方を紹介可） 
+Suwa_Taisha_Maemiya_Onbashira_II (小).jpg
+
+shimosha-harumiya-haiden-gohei.jpg	
+下社春宮・幣拝殿の精緻な彫刻と御幣アップ 
+Suwa_Taisha_Shimosha_Harumiya_shrine_with_Gohei (小).jpg
+
+2. 02_all_22_renamed/（全22枚のリネーム済みフルセット）
+上の7枚に加えて、以下の15枚もすべてリネーム済みで収録しています。
+
+リネーム後ファイル名	内容
+kamisha-maemiya-otorii.jpg	
+上社前宮・白い大鳥居 
+Suwa-taisha,_Kamisha_Maemiya,_otorii (小).jpg
+
+kamisha-maemiya-honden-stairs.jpg	
+上社前宮・本殿正面（石段込みの引きカット） 
+Suwa_Taisha_Maemiya_Honden (小).jpg
+
+kamisha-maemiya-honden-winter.jpg	
+上社前宮・本殿正面（冬〜初春カット） 
+諏訪大社_前宮_正面 (小).jpg
+
+kamisha-maemiya-onbashira-3.jpg	
+上社前宮・三之御柱 
+Suwa_Taisha_Maemiya_Onbashira_III (小).jpg
+
+kamisha-maemiya-onbashira-4.jpg	
+上社前宮・四之御柱 
+Suwa_Taisha_Maemiya_Onbashira_IV (小).jpg
+
+kamisha-maemiya-chozuya-dragon.jpg	
+上社前宮・龍の手水舎 
+Suwa_taisha_Kamisha_Maemiya_,_諏訪大社_上社_前宮_-_panoramio_(23) (小).jpg
+
+kamisha-maemiya-wakamikosha.jpg	
+上社前宮・若御子社 
+Suwa-taisha_Kamisha_Maemiya_-_Wakamiko-sha_(若御子社) (小).jpg
+
+kamisha-maemiya-tokoromatsusha.jpg	
+上社前宮・森の中の小さな石祠 
+Suwa-taisha,_Kamisha_Maemiya,_Tokomromatsu-sha (小).jpg
+
+kamisha-maemiya-shinryo.jpg	
+上社前宮・神陵（玉垣） 
+Suwa-taisha,_Kamisha_Maemiya,_shinryo-2 (小).jpg
+
+kamisha-maemiya-mine-tatae.jpg	
+峰湛（みねたたえ）の巨木と祠 
+Mine-tatae_(峰湛) (小).jpg
+
+kamisha-maemiya-yorishige-tower.jpg	
+諏訪頼重の供養塔 
+諏訪照雲頼重の供養塔 (小).jpg
+
+kamisha-maemiya-approach-panorama.jpg	
+上社前宮・入口交差点パノラマ遠景 
+Suwa_taisha_Kamisha_Maemiya_,_諏訪大社_上社_前宮_-_panoramio_(17) (小).jpg
+
+kamisha-maemiya-torii-repair.jpg	
+上社前宮・鳥居（工事足場あり／予備） 
+諏訪大社_前宮_鳥居 (小).jpg
+
+kamisha-archive-koezu.jpg	
+上社古絵図（歴史資料） 
+Kamisha-koezu_(上社古絵図).jpg
+
+kamisha-maemiya-archive-shojinya.jpg	
+上社前宮・精進屋（古写真・歴史資料） 
+Suwa_Taisha_Maemiya_Shōjinya_(諏訪大社_前宮_精進屋) (小).jpg
+
+ZIPを解凍して 01_blog_recommended の7枚（または使いたい分）を GitHub の images/ フォルダへアップロードすればすぐ記事に載せられます。
+
+このまま、今回の前宮実写写真も組み込んだ 「四社めぐり記事（2026-12-22-suwa-taisha-4sha-meguri.html）」の最新HTML を作成しますか？（あわせて上社個別記事 2026-12-03-suwa-taisha-kamisha.html への反映もできます）
+
+とりあえず全部アップロードしたので、今回のブログ改めて作り直して。
+
+他の画像はまた使う機会あれば利用して。
+
+諏訪大社「四社めぐり」完全ガイドの最新版HTML（2026-12-22-suwa-taisha-4sha-meguri.html）を作成しました。
+
+HTML のアイコン
+2026-12-22-suwa-taisha-4sha-meguri
+ HTML 
+冒頭は四社御朱印をそのままキープしつつ、イメージイラストを完全撤去し、今回アップロードされた上社前宮・下社春宮の写真と既存ストックを組み合わせて全20枚（御朱印2枚＋四社すべての境内実写18枚）のフル実写版に組み直しています。   
+suwa_taisha_maemiya_blog_photos.zip
+
+今回の作り直しポイント
+冒頭は四社実物御朱印をキープ： トップのアイキャッチ＆OGP画像は goshuin-suwa-taisha-4sha.jpg のまま維持し、セクション5の重複だけ整理して猫柄木製御朱印帳を主役に配置。
+
+イラスト0枚・四社すべて実写で揃う構成： これまで実写がなかった「上社 前宮」の本殿・鳥居・十間廊・御柱＆水眼の清流を加え、四社それぞれの空気感が写真だけで伝わる構成に刷新。   
+suwa_taisha_maemiya_blog_photos.zip
+
+縦長・横長のレイアウト最適化＆軽量化： 柱が切れないよう御柱の比較は縦長グリッド（3:4）、社殿や参道は横長グリッド（4:3）で統一し、冒頭以外の画像すべてに loading="lazy" を入れて表示速度も保っています。
+
+記事内の写真配置（計20枚）
+冒頭： 四社すべての御朱印4面（goshuin-suwa-taisha-4sha.jpg）
+
+1. 四社めぐりとは？（2×2グリッド）： 前宮・本殿正面 ／ 本宮・神楽殿 ／ 春宮・下馬橋 ／ 秋宮・神楽殿
+
+2. 諏訪大社の歴史3ポイント：
+
+① 自然信仰と本殿の有無（2枚）：本宮・硯石 ／ 前宮・本殿側面
+
+② 国譲り神話・軍神（1枚）：本宮・大鳥居（パスを /images/kamisha-torii.jpg に修正済み）
+
+③ 御柱祭と遷座祭（5枚）：本宮・一之御柱＆前宮・二之御柱と水眼の清流（縦2枚） ／ 春宮・秋宮の幣拝殿比較（横2枚） ／ 春宮・幣拝殿の彫刻と御幣アップ（1枚）
+
+4. 1日モデルスケジュール（巡る順・2×3グリッド）： ①前宮・鳥居 ／ ①前宮・十間廊 ／ ②本宮・布橋 ／ ③春宮・大鳥居 ／ ④秋宮・青銅製大鳥居 ／ ④秋宮・寝入りの杉
+
+5. 御朱印レポ： 下社御朱印＆猫柄木製御朱印帳（goshuin-suwa-taisha-shimosha-cover.jpg）   
+suwa_taisha_maemiya_blog_photos.zip
+
+GitHubへの反映手順
+上の 2026-12-22-suwa-taisha-4sha-meguri.html をダウンロードします。
+
+GitHubの suwa-blog で posts/ フォルダ を開き、「Add file」→「Upload files」 からそのままドラッグ＆ドロップして Commit changes を押せば上書き完了です（index.html や sitemap.xml の変更は不要です）。
+
+今回温存した残りの写真（前宮の一・三・四之御柱、龍の手水舎、白い大鳥居、神陵、峰湛、諏訪頼重の供養塔、上社古絵図など）は、すでに /images/ に入っているのでいつでもすぐ呼び出せます。次のタイミングで、既存の上社個別記事（2026-12-03-suwa-taisha-kamisha.html）に残っている比較イラストを外して前宮の実写写真へ差し替えるリライトも行いましょうか？   
+suwa_taisha_maemiya_blog_photos.zip
+
+
+
+
+
+
+
+Gemini は AI であり、不正確な情報を表示することがあります。
+
+Confirming image paths and validation
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【完全ガイド】長野県・諏訪大社「四社めぐり」｜歴史・車と電車のアクセス・1日モデルスケジュール＆実物御朱印レポ | 長野県 諏訪ノート</title>
+  <meta name="description" content="長野県・諏訪大社の四社めぐり（上社本宮・前宮、下社春宮・秋宮）を1日で楽しむ完全ガイド。四社すべての実写写真とともに、古代信仰や御柱祭の歴史、車と電車・バスのアクセス比較、目的別モデルスケジュール、実物の四社御朱印レポまで地元目線でまとめました。">
+  <link rel="canonical" href="https://suwa-blog.com/posts/2026-12-22-suwa-taisha-4sha-meguri.html">
+  <meta property="og:title" content="【完全ガイド】長野県・諏訪大社「四社めぐり」｜歴史・アクセス・1日モデルスケジュール＆実物御朱印レポ">
+  <meta property="og:description" content="上社（本宮・前宮）と下社（春宮・秋宮）を巡る諏訪大社「四社めぐり」。四社すべての境内写真、歴史の要点、車・公共交通機関それぞれの回り方と1日モデルコース、実際に拝受した四社すべての御朱印写真までまとめました。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://suwa-blog.com/posts/2026-12-22-suwa-taisha-4sha-meguri.html">
+  <meta property="og:image" content="https://suwa-blog.com/images/goshuin-suwa-taisha-4sha.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/suwa-blog_favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .photo-grid figure {
+      margin: 0;
+      text-align: center;
+    }
+    .photo-grid img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+    }
+    .photo-grid.portrait img {
+      aspect-ratio: 3 / 4;
+    }
+    .photo-grid figcaption {
+      font-size: 0.82rem;
+      color: var(--sub);
+      margin-top: 6px;
+      line-height: 1.5;
+    }
+    .photo-single {
+      margin: 24px 0;
+      text-align: center;
+    }
+    .photo-single img {
+      border-radius: 6px;
+    }
+    .photo-single.tall img {
+      max-height: 480px;
+      width: auto;
+      max-width: 100%;
+      display: block;
+      margin: 0 auto;
+    }
+    .photo-single figcaption {
+      font-size: 0.85rem;
+      color: var(--sub);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+    @media (max-width: 640px) {
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+      .photo-grid.portrait img {
+        max-height: 480px;
+        width: auto;
+        max-width: 100%;
+        margin: 0 auto;
+        aspect-ratio: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a class="site-title" href="/">諏訪<span>ノート</span></a>
+      <nav>
+        <a href="/">記事一覧</a>
+        <a href="https://forms.gle/koV2iRkBDaqM7jhi9" target="_blank" rel="noopener noreferrer">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="article-wrap">
+      <a class="back-link" href="/">← 記事一覧に戻る</a>
+      <div class="post-meta">
+        <time datetime="2026-12-22">2026-12-22</time>
+        <span class="tag">歴史・神社</span>
+        <span class="tag tag-sightseeing">観光・絶景</span>
+      </div>
+      <h1>【完全ガイド】長野県・諏訪大社「四社めぐり」｜歴史・車と電車のアクセス・1日モデルスケジュール＆実物御朱印レポ</h1>
+
+      <div class="article-body">
+        <p>全国に約1万社以上ある諏訪神社の総本社であり、日本最古級の神社の一つとして知られる長野県の<strong>「諏訪大社（すわたいしゃ）」</strong>。実は諏訪大社はひとつの神社ではなく、諏訪湖を挟んで南と北に分かれた<strong>4つのお宮（上社本宮・上社前宮・下社春宮・下社秋宮）</strong>の総称です。</p>
+
+        <p>この4つのお宮すべてを参拝する旅は<strong>「四社めぐり（四社まいり）」</strong>と呼ばれ、社殿の造りも、御神体も、境内の空気感もそれぞれ異なるため、巡るほどに諏訪の歴史と信仰の奥深さを体感できます。</p>
+
+        <p>この記事では、初めて四社めぐりを計画する方に向けて、<strong>ざっくりわかる諏訪大社の歴史、車と電車・バスそれぞれの交通手段と注意点、1日モデルスケジュール</strong>、そして<strong>筆者自身が実際に拝受した四社すべての御朱印レポ</strong>まで、四社すべての境内写真とあわせて解説します。</p>
+
+        <figure class="photo-single">
+          <img src="/images/goshuin-suwa-taisha-4sha.jpg" alt="諏訪大社四社（上社本宮・上社前宮・下社秋宮・下社春宮）すべての御朱印を並べた写真">
+          <figcaption>筆者が実際に拝受した諏訪大社四社の御朱印（右から本宮・前宮・秋宮・春宮）。四社それぞれ角印の色が異なります</figcaption>
+        </figure>
+
+        <nav class="callout" aria-label="目次" style="margin: 24px 0;">
+          <strong>この記事の目次</strong>
+          <ol style="margin: 8px 0 0; padding-left: 20px;">
+            <li><a href="#overview" style="color: inherit;">諏訪大社「四社めぐり」とは？位置関係と基本ルール</a></li>
+            <li><a href="#history" style="color: inherit;">参拝前に知ると10倍面白い！諏訪大社の歴史3ポイント</a></li>
+            <li><a href="#access" style="color: inherit;">【車 vs 電車・バス】交通機関と移動のコツ・注意点</a></li>
+            <li><a href="#schedule" style="color: inherit;">目的別・四社めぐり1日モデルスケジュール（車／電車・バス）</a></li>
+            <li><a href="#goshuin" style="color: inherit;">【実物レポ】四社めぐりの御朱印帳と記念品の楽しみ方</a></li>
+            <li><a href="#detail-guides" style="color: inherit;">各お宮の詳しい見どころ＆あわせて立ち寄りたい周辺スポット</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="overview">1. 諏訪大社「四社めぐり」とは？位置関係と基本ルール</h2>
+        <p>諏訪大社は、諏訪湖の南側に位置する<strong>「上社（かみしゃ）」の2宮</strong>と、北側の下諏訪町に位置する<strong>「下社（しもしゃ）」の2宮</strong>の合計4社で構成されています。上社エリアと下社エリアは、諏訪湖を挟んで直線距離で約10km前後（車で約25〜30分）離れています。</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>区分</th>
+              <th>お宮の名前</th>
+              <th>所在地</th>
+              <th>特徴・ひとこと</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2"><strong>上社</strong><br>（諏訪湖の南）</td>
+              <td><strong>本宮（ほんみや）</strong></td>
+              <td>諏訪市中洲宮山</td>
+              <td>重要文化財の社殿群と長い回廊「布橋」が並ぶ荘厳な表舞台</td>
+            </tr>
+            <tr>
+              <td><strong>前宮（まえみや）</strong></td>
+              <td>茅野市宮川</td>
+              <td>諏訪信仰発祥の地。四社で唯一「本殿」があり、4本の御柱すべてを間近で見られる</td>
+            </tr>
+            <tr>
+              <td rowspan="2"><strong>下社</strong><br>（諏訪湖の北）</td>
+              <td><strong>春宮（はるみや）</strong></td>
+              <td>下諏訪町大門</td>
+              <td>砥川沿いの静かな聖域。下馬橋や徒歩圏の「万治の石仏」が見どころ</td>
+            </tr>
+            <tr>
+              <td><strong>秋宮（あきみや）</strong></td>
+              <td>下諏訪町武居</td>
+              <td>旧街道の宿場町に佇む華やかなお宮。神楽殿の大しめ縄・青銅製狛犬は圧巻</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>写真で見比べる！四社それぞれの佇まい</h3>
+        <div class="photo-grid">
+          <figure>
+            <img src="/images/kamisha-maemiya-haisho.jpg" alt="緑豊かな木立に囲まれた諏訪大社 上社前宮の本殿正面" loading="lazy">
+            <figcaption>【上社 前宮】森と清流に包まれた諏訪信仰の原点。素朴で清らかな空気が流れます</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/kamisha-kaguraden.jpg" alt="大太鼓が納められた諏訪大社 上社本宮の神楽殿" loading="lazy">
+            <figcaption>【上社 本宮】重要文化財の建造物が立ち並ぶ荘厳な表舞台（写真は大太鼓を納める神楽殿）</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-harumiya-gebabashi.jpg" alt="室町時代の様式を伝える諏訪大社 下社春宮の下馬橋" loading="lazy">
+            <figcaption>【下社 春宮】砥川沿いの静かな聖域。下社最古の建造物「下馬橋」がシンボル</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-akimiya-kaguraden.jpg" alt="巨大な注連縄と青銅製狛犬が並ぶ諏訪大社 下社秋宮の神楽殿" loading="lazy">
+            <figcaption>【下社 秋宮】大しめ縄と日本最大級の青銅製狛犬が出迎える華やかな神楽殿</figcaption>
+          </figure>
+        </div>
+
+        <div class="callout">
+          <strong>回り方に決まった順番はあるの？</strong><br>
+          四社めぐりに<strong>「この順番で回らなければならない」という公式ルールはありません</strong>。出発地や交通手段にあわせて、<strong>「上社（前宮・本宮）→ 下社（春宮・秋宮）」</strong>または<strong>「下社 → 上社」</strong>のように、南と北のエリアごとにまとめて巡るのが移動ロスが少なく定番です。また、1日で回り切らず<strong>1泊2日や別日に分けて巡ってもOK</strong>です。
+        </div>
+
+        <h2 id="history">2. 参拝前に知ると10倍面白い！諏訪大社の歴史3ポイント</h2>
+        <p>ただ社殿を眺めるだけでも立派な諏訪大社ですが、背景にある歴史を3つだけ知っておくと、現地での見え方がガラッと変わります。</p>
+
+        <h3>① 日本最古級の「自然信仰」と本殿の有無</h3>
+        <p>一般的な神社には神様が鎮まる「本殿」がありますが、諏訪大社では<strong>上社本宮・下社春宮・下社秋宮の3社に本殿がありません</strong>。上社本宮は背後の<strong>守屋山（もりやさん）</strong>や境内の磐座（硯石など）を、下社は<strong>御神木（春宮は杉、秋宮はイチイ）</strong>をそのまま御神体として拝む、建物が成立する以前からの極めて古い自然信仰の形が今も残っています。</p>
+        <p>一方で、四社の中で<strong>唯一「本殿」があるのは上社前宮</strong>（1932年造営）。同じ上社でも、山や岩を拝む本宮と、静かな森の中に本殿を構える前宮を両方歩いて見比べるのが醍醐味です。</p>
+
+        <div class="photo-grid">
+          <figure>
+            <img src="/images/kamisha-suzuriishi.jpg" alt="諏訪大社 上社本宮の拝殿奥にある苔むした巨岩・硯石（すずりいし）" loading="lazy">
+            <figcaption>【上社 本宮】拝殿奥に鎮座する磐座「硯石」。山や巨岩そのものを拝む古代信仰の名残</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/kamisha-maemiya-honden-side.jpg" alt="木立の中に佇む諏訪大社 上社前宮の本殿側面" loading="lazy">
+            <figcaption>【上社 前宮】四社の中で唯一「本殿」が設けられており、木立の中に素朴な社殿が佇みます</figcaption>
+          </figure>
+        </div>
+
+        <h3>② 国譲り神話と「軍神・農耕神」としての篤い崇敬</h3>
+        <p>主祭神は、『古事記』の国譲り神話で出雲から諏訪の地へやってきたと伝わる<strong>建御名方神（たけみなかたのかみ）</strong>と、妃神の<strong>八坂刀売神（やさかとめのかみ）</strong>です。古くは風や水を司る農耕・狩猟の神として、さらに中世以降は源頼朝や武田信玄をはじめとする名だたる武将たちから<strong>「戦勝の神（軍神）」</strong>として深く信仰されてきました。</p>
+
+        <figure class="photo-single tall">
+          <img src="/images/kamisha-torii.jpg" alt="木漏れ日が差し込む諏訪大社 上社本宮の大鳥居と入口御門" loading="lazy">
+          <figcaption>守屋山の麓に鎮座する上社本宮の大鳥居。古代からの自然信仰と江戸時代の重要文化財社殿が共存します</figcaption>
+        </figure>
+
+        <h3>③ 今も息づく2つの大きな神事「御柱祭」と「遷座祭」</h3>
+        <ul>
+          <li><strong>御柱祭（おんばしらさい）：</strong>数えで7年ごと（6年おき・寅年と申年）に山からモミの巨木を切り出し、四社それぞれの社殿の四隅に4本ずつ（計16本）曳き建てる天下の大祭。普段の参拝でも、各境内にそびえる御柱を間近に見上げることができます。特に<strong>上社前宮では4本すべての御柱のすぐそばまで歩いて近づける</strong>のが魅力です。</li>
+          <li><strong>遷座祭（せんざさい）：</strong>下社では、神様が季節によって居場所を移すという珍しい信仰が今も続いています。毎年<strong>2月1日に秋宮から春宮へ</strong>、<strong>8月1日に春宮から秋宮へ</strong>と神様がお引っ越しをします。</li>
+        </ul>
+
+        <div class="photo-grid portrait">
+          <figure>
+            <img src="/images/kamisha-onbashira.jpg" alt="諏訪大社 上社本宮の一之御柱" loading="lazy">
+            <figcaption>【上社 本宮】天に向かってそびえ立つ「一之御柱」。モミの巨木の迫力は圧巻</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/kamisha-maemiya-onbashira-2-suiga.jpg" alt="水眼の清流のほとりに立つ諏訪大社 上社前宮の二之御柱" loading="lazy">
+            <figcaption>【上社 前宮】名水「水眼（すいが）の清流」のすぐ脇に立つ「二之御柱」。4本すべて間近で拝観可能</figcaption>
+          </figure>
+        </div>
+
+        <div class="photo-grid">
+          <figure>
+            <img src="/images/shimosha-harumiya-heihaiden.jpg" alt="諏訪大社 下社春宮の幣拝殿と左右片拝殿" loading="lazy">
+            <figcaption>【下社 春宮】2月〜7月に神様が鎮まる春宮の幣拝殿（大隅流・伊藤長左衛門作）</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-akimiya-heihaiden.jpg" alt="諏訪大社 下社秋宮の幣拝殿" loading="lazy">
+            <figcaption>【下社 秋宮】8月〜翌1月に神様が鎮まる秋宮の幣拝殿（立川流・立川和四郎富棟作）</figcaption>
+          </figure>
+        </div>
+
+        <figure class="photo-single tall">
+          <img src="/images/shimosha-harumiya-haiden-gohei.jpg" alt="精緻な彫刻が施された諏訪大社 下社春宮の幣拝殿と御幣" loading="lazy">
+          <figcaption>下社春宮の幣拝殿を間近に見上げると、江戸時代の名工による重厚な彫刻美に目を奪われます。同じ設計図で造られた秋宮と見比べるのも下社ならではの楽しみです</figcaption>
+        </figure>
+
+        <h2 id="access">3. 【車 vs 電車・バス】交通機関と移動のコツ・注意点</h2>
+        <p>四社は諏訪市・茅野市・下諏訪町に点在しているため、<strong>車で行くか、電車・バスで回るか</strong>によって所要時間と動きやすさが大きく変わります。</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>移動手段</th>
+              <th>所要時間の目安</th>
+              <th>メリット・現地の注意点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>車（マイカー・レンタカー）</strong></td>
+              <td><strong>約3.5〜5時間</strong><br>（参拝＋移動／食事別）</td>
+              <td>四社すべてに<strong>無料駐車場</strong>あり。中央道「諏訪IC」から上社へ約5〜10分、「岡谷IC」から下社へも好アクセス。1日で最も効率よく回れる王道手段です。</td>
+            </tr>
+            <tr>
+              <td><strong>電車＋徒歩・バス・タクシー</strong></td>
+              <td><strong>約5.5〜7時間</strong><br>（ランチ含む1日コース）</td>
+              <td><strong>下社（春宮・秋宮）</strong>はJR下諏訪駅から徒歩圏内（秋宮約10分・春宮約15〜20分、2社間も徒歩約15〜20分）で車なしでも快適。<strong>上社（本宮・前宮）</strong>はJR茅野駅または上諏訪駅からバス・タクシーを利用します。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="callout">
+          <strong>【公共交通機関の要注意ポイント】上社エリアの路線バスに気をつけて！</strong><br>
+          下社はJR下諏訪駅から歩いてスムーズに回れますが、<strong>上社（本宮・前宮）は最寄りのJR茅野駅・上諏訪駅から距離があります</strong>。路線バスは本数が少なく、系統によっては<strong>土日祝や年末年始に運休</strong>となる路線もあるため、必ず事前に最新ダイヤを確認しておきましょう。<br>
+          土日祝や限られた時間で確実に回りたい場合は、<strong>茅野駅または上諏訪駅からタクシーを利用</strong>するのが安心です（前宮⇔本宮の間は車で約5分、歩くと約25〜30分です）。
+        </div>
+
+        <p>※JR茅野駅を拠点にする場合は、駅での乗り換え待ち時間やバス利用時の注意点（現金・キャッシュレス対応や周辺施設）も事前にチェックしておくとスムーズです。<br>
+        → <a href="/posts/2026-12-19-chino-station-waiting-guide.html">JR茅野駅「待ち時間・乗り換え」完全攻略ガイド</a></p>
+
+        <h2 id="schedule">4. 目的別・四社めぐり1日モデルスケジュール</h2>
+        <p>移動の無駄が少なく、ランチや名物スイーツも無理なく組み込める<strong>「上社（南）→ ランチ → 下社（北）」</strong>の王道ルートを、車・公共交通機関それぞれのタイムスケジュールでまとめました。</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>時間帯</th>
+              <th>車ルート（諏訪IC発着モデル）</th>
+              <th>電車＋バス・タクシー（茅野駅→下諏訪駅モデル）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>9:30</strong></td>
+              <td><strong>① 上社 前宮</strong>（約30〜40分）<br>鳥居・十間廊・静かな森と「水眼の清流」、4本の御柱すべてを間近に見学</td>
+              <td>JR茅野駅着 → タクシー等で<strong>① 上社 前宮</strong>へ（約10分）</td>
+            </tr>
+            <tr>
+              <td><strong>10:30</strong></td>
+              <td>車で約5分 → <strong>② 上社 本宮</strong>（約50分）<br>布橋・重要文化財の社殿群・温泉手水「明神湯」を参拝</td>
+              <td>徒歩（約25〜30分）またはタクシーで<strong>② 上社 本宮</strong>へ参拝</td>
+            </tr>
+            <tr>
+              <td><strong>12:00</strong></td>
+              <td>門前町や諏訪・茅野エリアでランチ<br>（信州そば・地元グルメなど）</td>
+              <td>本宮門前または上諏訪駅周辺でランチ → JR中央本線で<strong>下諏訪駅</strong>へ</td>
+            </tr>
+            <tr>
+              <td><strong>13:30</strong></td>
+              <td>諏訪湖畔をドライブ（約25〜30分）→ <strong>③ 下社 春宮</strong>（約40分）<br>下馬橋・幣拝殿＋すぐ近くの「万治の石仏」へ</td>
+              <td>JR下諏訪駅から徒歩（約15〜20分）で<strong>③ 下社 春宮</strong>＋「万治の石仏」へ</td>
+            </tr>
+            <tr>
+              <td><strong>14:40</strong></td>
+              <td>車で約5分 → <strong>④ 下社 秋宮</strong>（約40〜50分）<br>大しめ縄・青銅製狛犬・寝入りの杉・御神湯を参拝</td>
+              <td>旧中山道を散策しながら徒歩移動（約20分）→ <strong>④ 下社 秋宮</strong>を参拝</td>
+            </tr>
+            <tr>
+              <td><strong>15:40〜</strong></td>
+              <td>門前で名物の塩羊羹や日帰り温泉に立ち寄り → 岡谷IC方面へ帰路</td>
+              <td>門前の和菓子や共同浴場で一息 → JR下諏訪駅（徒歩約10分）から帰路</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>巡る順番で見る！四社めぐり1日のハイライト風景</h3>
+        <div class="photo-grid">
+          <figure>
+            <img src="/images/kamisha-maemiya-torii.jpg" alt="緑に包まれた諏訪大社 上社前宮の鳥居と狛犬、奥に十間廊" loading="lazy">
+            <figcaption>①【上社 前宮】鳥居と狛犬をくぐり、坂道を登って本殿へ。御朱印の授与所は鳥居のすぐ近く</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/kamisha-maemiya-jikkenro.jpg" alt="諏訪大社 上社前宮の十間廊（じっけんろう）" loading="lazy">
+            <figcaption>①【上社 前宮】古来の重要神事「御頭祭」などが行われる歴史ある建物「十間廊」</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/kamisha-nunobashi.jpg" alt="杉木立の中に伸びる諏訪大社 上社本宮の布橋" loading="lazy">
+            <figcaption>②【上社 本宮】かつては大祝だけが通れた約70mの長い回廊「布橋」</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-harumiya-torii.jpg" alt="参道入口に立つ諏訪大社 下社春宮の御影石製大鳥居" loading="lazy">
+            <figcaption>③【下社 春宮】砥川沿いの落ち着いた参道入口に立つ御影石の大鳥居</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-akimiya-torii.jpg" alt="青銅製の大鳥居と太鼓橋が迎える諏訪大社 下社秋宮の正面参道" loading="lazy">
+            <figcaption>④【下社 秋宮】旧中山道の宿場町に佇む、青銅製の大鳥居と太鼓橋の正面参道</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-akimiya-neirinosugi.jpg" alt="樹齢約800年と伝わる諏訪大社 下社秋宮のご神木・寝入りの杉" loading="lazy">
+            <figcaption>④【下社 秋宮】夜になると枝を垂れて眠るように見えると伝わる、樹齢約800年の「寝入りの杉」</figcaption>
+          </figure>
+        </div>
+
+        <div class="callout">
+          <strong>【スケジュール作りの鉄則】御朱印目当てなら15:30〜16:00までに4社目へ！</strong><br>
+          境内自体は早朝から参拝できますが、御朱印やお守りを授与している<strong>授与所の受付時間</strong>（目安：8:30〜16:30〜17:00頃、季節や社により変動）には限りがあります。四社すべての御朱印を集めたい場合は、遅くとも<strong>15:30〜16:00頃までに最後の4社目へ到着するペース</strong>で動くと安心です。
+        </div>
+
+        <h2 id="goshuin">5. 【実物レポ】四社めぐりの御朱印帳と記念品の楽しみ方</h2>
+        <p>四社めぐりの大きな楽しみのひとつが、4つのお宮それぞれで拝受できる<strong>御朱印</strong>です。冒頭でご紹介した4面並びの実物写真を見比べてみると、パッと見は同じ「諏訪大社」の御朱印に見えますが、<strong>右下の小さな角印の色と文字</strong>にしっかり4社それぞれの個性が出ています。</p>
+
+        <ul>
+          <li><strong>上社 本宮（冒頭写真の一番右）：</strong>青色の印「諏訪 本宮」</li>
+          <li><strong>上社 前宮（右から2番目）：</strong>緑色の印「前宮」</li>
+          <li><strong>下社 秋宮（左から2番目）：</strong>紫色の印「秋宮」</li>
+          <li><strong>下社 春宮（一番左）：</strong>赤色の印「春宮」</li>
+        </ul>
+        <p>さらに日付を見ていただくとわかるとおり、筆者は<strong>上社（本宮・前宮）を5月29日、下社（秋宮・春宮）を6月6日と、2回に分けて参拝</strong>しました。「四社まいり」は必ずしも1日で回り切る必要はないので、観光や温泉・グルメとあわせて1泊2日や複数回に分けてじっくり楽しむのもおすすめです。</p>
+
+        <figure class="photo-single">
+          <img src="/images/goshuin-suwa-taisha-shimosha-cover.jpg" alt="下社春宮・秋宮の御朱印と愛用している猫の切り絵風木製御朱印帳" loading="lazy">
+          <figcaption>下社（秋宮・春宮）の御朱印と、筆者が愛用している木製の猫柄御朱印帳</figcaption>
+        </figure>
+
+        <h3>四社コンプリートでいただける「四社まいり記念品」</h3>
+        <p>四社すべての御朱印をいただくと、最後の4社目の授与所で<strong>「四社まいり記念品」</strong>（オリジナル巾着や名物のそば落雁など、時期により内容は異なります）を拝受できます。もちろん諏訪大社オリジナルの御朱印帳を現地で新調するのも素敵ですし、写真のように普段愛用しているお気に入りの御朱印帳を持参しても大丈夫です。</p>
+
+        <div class="callout">
+          <strong>御朱印をいただくときのちょっとした準備</strong><br>
+          初穂料は<strong>現金（500円玉や千円札など小銭）</strong>を用意しておくと授与所でスムーズです。また、繁忙期や連休中は直書きではなく書き置き対応になる場合もあります。最新の初穂料や受付時間は諏訪大社公式サイトをご確認ください。
+        </div>
+
+        <h2 id="detail-guides">6. 各お宮の詳しい見どころ＆あわせて立ち寄りたい周辺スポット</h2>
+        <p>上社・下社それぞれの見どころや境内の歩き方については、写真たっぷりの個別記事で詳しく掘り下げています。出発前の予習や現地でのガイドとしてあわせてご活用ください。</p>
+
+        <div class="callout">
+          <strong>【深掘りガイド】上社・下社の個別記事はこちら</strong><br>
+          → <a href="/posts/2026-12-03-suwa-taisha-kamisha.html">【初心者向け】長野県・諏訪大社「上社」の歩き方｜本宮と前宮の違い・見どころを写真付きで解説</a><br>
+          → <a href="/posts/2026-12-04-suwa-taisha-shimosha.html">長野県・諏訪大社「下社」の歩き方！春宮と秋宮の違い・見どころ・町歩きガイド</a>
+        </div>
+
+        <h3>四社めぐりと相性抜群！諏訪・茅野の立ち寄りスポット</h3>
+        <p>せっかく諏訪湖を一周するように巡るなら、地元のグルメ・温泉・絶景もセットで楽しむと旅の満足度がぐっと上がります。</p>
+        <ul>
+          <li><strong>上社エリア周辺で信州そば：</strong><a href="/posts/2026-12-07-chino-chojusarashina-soba.html">茅野市「長寿更科」人気メニュー＆紹介ガイド</a>（ビーナスライン沿いの名店）</li>
+          <li><strong>参拝のあとに日帰り温泉でひと休み：</strong><a href="/posts/2026-12-16-suwa-chino-onsen-guide.html">【保存版】長野・諏訪と茅野の温泉どこ行く？湖畔のレトロ湯から八ヶ岳の秘湯まで</a></li>
+          <li><strong>電車旅なら上諏訪で地酒めぐり：</strong><a href="/posts/2026-12-05-suwa-gokura-sake.html">【保存版】諏訪五蔵「酒蔵めぐり」完全ガイド｜ごくらくセット・5蔵の営業時間と歩き方</a></li>
+          <li><strong>夕暮れの諏訪湖パノラマ絶景：</strong><a href="/posts/2026-12-16-suwa-tateishi-park-guide.html">諏訪湖の絶景「立石公園」ガイド｜夕日・夜景・アクセスまとめ</a></li>
+        </ul>
+
+        <hr style="margin: 32px 0; border: none; border-top: 1px solid var(--border);">
+        <p style="font-size: 0.9rem; color: var(--sub);">※参拝時間・授与所の受付時間・初穂料・バスの運行ダイヤや最新の行事予定は変更になる場合があります。お出かけ前に諏訪大社公式サイトや各交通機関の最新情報をご確認ください。<br>※御朱印写真は筆者撮影。境内写真の一部は Wikimedia Commons（CCライセンスに基づき掲載）を使用しています。</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 諏訪ノート — Hosted on Azure Static Web Apps (Free) |
+    <a href="/privacy.html" style="color: inherit;">プライバシーポリシー・免責事項</a> |
+    <a href="https://forms.gle/koV2iRkBDaqM7jhi9" target="_blank" rel="noopener noreferrer" style="color: inherit;">お問い合わせ</a>
+  </footer>
+
+</body>
+</html>
+2026-12-22-suwa-taisha-4sha-meguri.html
+「2026-12-22-suwa-taisha-4sha-meguri.html」を表示しています。
