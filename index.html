@@ -43,6 +43,16 @@
     </div>
 
     <div class="post-list">
+      <a class="post-card" href="/posts/2026-12-23-okaya-unagi-guide.html" data-cat="gourmet sightseeing">
+        <div class="post-meta">
+          <time datetime="2026-12-23">2026-12-23</time>
+          <span class="tag tag-gourmet">グルメ</span>
+          <span class="tag tag-sightseeing">観光・絶景</span>
+        </div>
+        <h2>【岡谷うなぎガイド】諏訪湖畔で味わう名店選び・アクセス・予約のコツまとめ</h2>
+        <p>うなぎの街として知られる長野県・岡谷エリアの楽しみ方をまとめました。観光やドライブとあわせて立ち寄りやすいチェックポイントを整理しています。</p>
+      </a>
+
       <a class="post-card" href="/posts/2026-12-22-suwa-taisha-4sha-meguri.html" data-cat="history sightseeing">
         <div class="post-meta">
           <time datetime="2026-12-22">2026-12-22</time>
@@ -193,7 +203,7 @@
         const cat = btn.dataset.cat;
 
         cards.forEach(card => {
-          const cats = (card.dataset.cat || '').split(' ');
+          const cats = (card.dataset.cat || '').trim().split(/\s+/).filter(Boolean);
           if (cat === 'all' || cats.includes(cat)) {
             card.style.display = '';
           } else {
