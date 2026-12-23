@@ -14,6 +14,36 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/suwa-blog_favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
+  <style>
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .photo-grid figure {
+      margin: 0;
+      text-align: center;
+    }
+    .photo-grid img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+    }
+    .photo-grid figcaption {
+      font-size: 0.82rem;
+      color: var(--sub);
+      margin-top: 6px;
+      line-height: 1.5;
+    }
+    @media (max-width: 640px) {
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -99,6 +129,11 @@
           </tbody>
         </table>
 
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/kamisha-comparison.jpg" alt="重厚な社殿群の上社本宮（左）と、森と清流・4本の御柱に囲まれた素朴な上社前宮（右）の比較イラスト">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">同じ上社でも雰囲気は対照的。荘厳な「本宮（左）」と、森と清流に包まれた素朴な「前宮（右）」（イメージイラスト）</figcaption>
+        </figure>
+
         <div class="callout">
           <strong>回り方に決まった順番はあるの？</strong><br>
           四社めぐりに<strong>「この順番で回らなければならない」という公式ルールはありません</strong>。出発地や交通手段にあわせて、<strong>「上社（前宮・本宮）→ 下社（春宮・秋宮）」</strong>または<strong>「下社 → 上社」</strong>のように、南と北のエリアごとにまとめて巡るのが移動ロスが少なく定番です。また、1日で回り切らず<strong>1泊2日や別日に分けて巡ってもOK</strong>です。
@@ -112,8 +147,13 @@
         <p>※なお、四社の中で唯一「本殿」があるのは上社前宮（1932年造営）です。</p>
 
         <figure style="margin: 24px 0; text-align: center;">
-          <img src="/kamisha-torii.jpg" alt="木漏れ日が差し込む諏訪大社 上社本宮の大鳥居と入口御門" style="max-height: 480px; width: auto; display: block; margin: 0 auto;">
-          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">守屋山の麓に鎮座する上社本宮。古代からの自然信仰と江戸時代の重要文化財社殿が共存します</figcaption>
+          <img src="/images/kamisha-torii.jpg" alt="木漏れ日が差し込む諏訪大社 上社本宮の大鳥居と入口御門" style="max-height: 480px; width: auto; display: block; margin: 0 auto;">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">守屋山の麓に鎮座する上社本宮の大鳥居。古代からの自然信仰と江戸時代の重要文化財社殿が共存します</figcaption>
+        </figure>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/kamisha-suzuriishi.jpg" alt="諏訪大社 上社本宮の拝殿奥にある苔むした巨岩・硯石（すずりいし）">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">上社本宮の奥に鎮座する神聖な磐座「硯石（すずりいし）」。山や巨岩そのものを拝む古代信仰の名残です</figcaption>
         </figure>
 
         <h3>② 国譲り神話と「軍神・農耕神」としての篤い崇敬</h3>
@@ -124,6 +164,11 @@
           <li><strong>御柱祭（おんばしらさい）：</strong>数えで7年ごと（6年おき・寅年と申年）に山からモミの巨木を切り出し、四社それぞれの社殿の四隅に4本ずつ（計16本）曳き建てる天下の大祭。普段の参拝でも、各境内にそびえる御柱を間近に見上げることができます。</li>
           <li><strong>遷座祭（せんざさい）：</strong>下社では、神様が季節によって居場所を移すという珍しい信仰が今も続いています。毎年<strong>2月1日に秋宮から春宮へ</strong>、<strong>8月1日に春宮から秋宮へ</strong>と神様がお引っ越しをします。</li>
         </ul>
+
+        <figure style="margin: 24px 0; text-align: center;">
+          <img src="/images/kamisha-onbashira.jpg" alt="諏訪大社 上社本宮の一之御柱" style="max-height: 480px; width: auto; display: block; margin: 0 auto;">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">天に向かってそびえ立つ上社本宮の「一之御柱」。普段の参拝でもモミの巨木の迫力を間近に体感できます</figcaption>
+        </figure>
 
         <figure style="margin: 24px 0; text-align: center;">
           <img src="/images/shimosha-akimiya-kaguraden.jpg" alt="巨大な注連縄と青銅製狛犬が並ぶ諏訪大社 下社秋宮の神楽殿">
@@ -209,10 +254,25 @@
           </tbody>
         </table>
 
-        <figure style="margin: 24px 0; text-align: center;">
-          <img src="/images/shimosha-harumiya-gebabashi.jpg" alt="室町時代の様式を伝える諏訪大社 下社春宮の下馬橋">
-          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">下社春宮のシンボル「下馬橋」。春宮から旧中山道を歩いて秋宮へ向かう約20分の町歩きも下社ならではの楽しみです</figcaption>
-        </figure>
+        <h3>巡る順番で見る！境内のハイライト風景</h3>
+        <div class="photo-grid">
+          <figure>
+            <img src="/images/kamisha-nunobashi.jpg" alt="杉木立の中に伸びる諏訪大社 上社本宮の布橋">
+            <figcaption>【上社 本宮】かつては大祝だけが通れた約70mの回廊「布橋」</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/kamisha-kaguraden.jpg" alt="大太鼓が納められた諏訪大社 上社本宮の神楽殿">
+            <figcaption>【上社 本宮】大太鼓が納められた重厚な神楽殿</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-harumiya-gebabashi.jpg" alt="室町時代の様式を伝える諏訪大社 下社春宮の下馬橋">
+            <figcaption>【下社 春宮】室町時代の様式を伝えるシンボル「下馬橋」</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/shimosha-harumiya-heihaiden.jpg" alt="精緻な彫刻が施された諏訪大社 下社春宮の幣拝殿">
+            <figcaption>【下社 春宮】江戸時代の名工が手がけた幣拝殿と彫刻</figcaption>
+          </figure>
+        </div>
 
         <div class="callout">
           <strong>【スケジュール作りの鉄則】御朱印目当てなら15:30〜16:00までに4社目へ！</strong><br>
@@ -220,17 +280,10 @@
         </div>
 
         <h2 id="goshuin">5. 【実物レポ】四社めぐりの御朱印帳と記念品の楽しみ方</h2>
-        <p>四社めぐりの大きな楽しみのひとつが、4つのお宮それぞれで拝受できる<strong>御朱印</strong>です。ここで、筆者自身が実際に巡って集めた御朱印帳の実物をご紹介します。</p>
+        <p>四社めぐりの大きな楽しみのひとつが、4つのお宮それぞれで拝受できる<strong>御朱印</strong>です。冒頭でご紹介した4面並びの実物写真を見比べてみると、パッと見は同じ「諏訪大社」の御朱印に見えますが、<strong>右下の小さな角印の色と文字</strong>にしっかり4社それぞれの個性が出ています。</p>
 
-        <figure style="margin: 24px 0; text-align: center;">
-          <img src="/images/goshuin-suwa-taisha-4sha.jpg" alt="諏訪大社四社の御朱印4面（右から上社本宮・上社前宮・下社秋宮・下社春宮）">
-          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">四社すべての御朱印を並べた4面。力強い「信濃國一之宮 諏訪大社」の墨書と朱印が圧巻です</figcaption>
-        </figure>
-
-        <h3>実物を並べてわかる！4社の御朱印の見分けポイント</h3>
-        <p>パッと見は4枚とも同じ「諏訪大社」の御朱印に見えますが、<strong>右下の小さな角印の色と文字</strong>に注目すると、しっかり4社それぞれの個性が出ています。</p>
         <ul>
-          <li><strong>上社 本宮（一番右）：</strong>青色の印「諏訪 本宮」</li>
+          <li><strong>上社 本宮（冒頭写真の一番右）：</strong>青色の印「諏訪 本宮」</li>
           <li><strong>上社 前宮（右から2番目）：</strong>緑色の印「前宮」</li>
           <li><strong>下社 秋宮（左から2番目）：</strong>紫色の印「秋宮」</li>
           <li><strong>下社 春宮（一番左）：</strong>赤色の印「春宮」</li>
