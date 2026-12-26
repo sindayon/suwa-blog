@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>諏訪ノート｜おすすめ記事・リンク集</title>
-  <meta name="description" content="長野県・諏訪・茅野の地元目線ガイド「諏訪ノート」のInstagram用リンク集。最新記事や人気ガイドにすぐアクセスできます。">
+  <meta name="description" content="長野県・諏訪・茅野の地元目線ガイド「諏訪ノート」のX・Instagram用リンク集。最新記事や人気ガイド、公式SNSにすぐアクセスできます。">
   <meta name="robots" content="noindex, follow">
   <link rel="icon" href="/suwa-blog_favicon.svg" type="image/svg+xml">
   <style>
@@ -35,7 +35,7 @@
     }
     .profile {
       text-align: center;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .logo-badge {
       width: 68px;
@@ -66,6 +66,47 @@
       color: var(--sub);
       margin: 0;
     }
+    /* 公式SNSボタン（X・Instagram） */
+    .sns-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .sns-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      line-height: 1.2;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+      transition: transform 0.12s ease, border-color 0.12s ease, background-color 0.12s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .sns-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+    @media (hover: hover) {
+      .sns-btn:hover {
+        border-color: var(--accent);
+        background: var(--accent-soft);
+      }
+    }
+    .sns-btn:active {
+      transform: scale(0.97);
+    }
+
     .section-title {
       font-size: 0.78rem;
       font-weight: 700;
@@ -90,6 +131,12 @@
       color: var(--text);
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
       transition: transform 0.12s ease, border-color 0.12s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    @media (hover: hover) {
+      .link-btn:hover {
+        border-color: var(--accent);
+      }
     }
     .link-btn:active {
       transform: scale(0.985);
@@ -149,12 +196,19 @@
       font-weight: 700;
       font-size: 0.95rem;
       box-shadow: 0 3px 10px rgba(30, 77, 59, 0.22);
+      -webkit-tap-highlight-color: transparent;
+    }
+    .all-btn:active {
+      transform: scale(0.985);
     }
     footer {
       text-align: center;
       margin-top: 28px;
       font-size: 0.78rem;
       color: var(--sub);
+    }
+    footer p {
+      margin: 6px 0;
     }
     footer a {
       color: var(--sub);
@@ -169,93 +223,107 @@
         <img src="/suwa-blog_favicon.svg" alt="諏訪ノート">
       </div>
       <h1>諏訪ノート</h1>
-      <p>長野県・諏訪と茅野の地元目線ガイド<br>👇 Instagramで見た記事はこちらから</p>
+      <p>長野県・諏訪と茅野の地元目線ガイド<br>👇 X・Instagramで見た記事はこちらから</p>
+      <div class="sns-row" aria-label="公式SNSアカウント">
+        <a class="sns-btn" href="https://x.com/suwa_local_note" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>公式X</span>
+        </a>
+        <a class="sns-btn" href="https://www.instagram.com/suwa_note/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm9.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          <span>公式Instagram</span>
+        </a>
+      </div>
     </header>
 
     <div class="section-title">🆕 最新・いま見られている記事</div>
     <div class="link-list">
       <a class="link-btn featured" href="/posts/2026-12-23-okaya-unagi-guide.html">
-        <span class="icon">🍱</span>
+        <span class="icon" aria-hidden="true">🍱</span>
         <span class="btn-body">
           <span class="badge badge-new">NEW</span>
           <span class="btn-title">岡谷うなぎガイド</span>
           <span class="btn-sub">名店選び・アクセス・予約のコツまとめ</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="link-btn featured" href="/posts/2026-12-22-suwa-taisha-4sha-meguri.html">
-        <span class="icon">⛩️</span>
+        <span class="icon" aria-hidden="true">⛩️</span>
         <span class="btn-body">
           <span class="badge badge-hot">おすすめ</span>
           <span class="btn-title">諏訪大社「四社めぐり」完全ガイド</span>
           <span class="btn-sub">1日モデルコース・駐車場・実物御朱印レポ</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="link-btn" href="/posts/2026-12-20-chino-ski-resorts-guide.html">
-        <span class="icon">⛷️</span>
+        <span class="icon" aria-hidden="true">⛷️</span>
         <span class="btn-body">
           <span class="badge badge-hot">冬の人気</span>
           <span class="btn-title">茅野から行けるスキー場おすすめ10選</span>
           <span class="btn-sub">比較表・初心者は2in1／山を滑るなら車山</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
     </div>
 
     <div class="section-title">📍 定番の観光・温泉・グルメガイド</div>
     <div class="link-list">
       <a class="link-btn" href="/posts/2026-12-21-suwa-oriental-switzerland-model-course.html">
-        <span class="icon">🚃</span>
+        <span class="icon" aria-hidden="true">🚃</span>
         <span class="btn-body">
           <span class="btn-title">「東洋のスイス」電車で巡る1日コース</span>
           <span class="btn-sub">シルク博物館・くらすわ・片倉館・立石公園</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="link-btn" href="/posts/2026-12-20-chino-chojusarashina-vol2.html">
-        <span class="icon">🥢</span>
+        <span class="icon" aria-hidden="true">🥢</span>
         <span class="btn-body">
           <span class="btn-title">茅野・信州そば名店「長寿更科」ガイド</span>
           <span class="btn-sub">手打ち動画・寒晒し蕎麦・メニュー＆予約</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="link-btn" href="/posts/2026-12-16-suwa-chino-onsen-guide.html">
-        <span class="icon">♨️</span>
+        <span class="icon" aria-hidden="true">♨️</span>
         <span class="btn-body">
           <span class="btn-title">諏訪・茅野の日帰り温泉どこ行く？</span>
           <span class="btn-sub">湖畔のレトロ外湯〜八ヶ岳・蓼科の秘湯</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="link-btn" href="/posts/2026-12-19-chino-station-waiting-guide.html">
-        <span class="icon">🚉</span>
+        <span class="icon" aria-hidden="true">🚉</span>
         <span class="btn-body">
           <span class="btn-title">JR茅野駅「待ち時間」完全攻略</span>
           <span class="btn-sub">バス現金の罠・駅そば・8Peaks・市民館</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
 
       <a class="link-btn" href="/posts/2026-12-06-minnano-tenho-suwa.html">
-        <span class="icon">🍜</span>
+        <span class="icon" aria-hidden="true">🍜</span>
         <span class="btn-body">
           <span class="btn-title">長野ソウルフード「みんなのテンホウ」</span>
           <span class="btn-sub">看板タンタンメン＆餃子・毎月14日の割引</span>
         </span>
-        <span class="arrow">›</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
     </div>
 
     <a class="all-btn" href="/">📚 ブログの全記事一覧を見る（諏訪ノート）</a>
 
     <footer>
+      <p>
+        <a href="https://x.com/suwa_local_note" target="_blank" rel="noopener noreferrer">X（@suwa_local_note）</a> ・
+        <a href="https://www.instagram.com/suwa_note/" target="_blank" rel="noopener noreferrer">Instagram（@suwa_note）</a>
+      </p>
       <p>
         <a href="https://forms.gle/koV2iRkBDaqM7jhi9" target="_blank" rel="noopener noreferrer">お問い合わせ</a> ・
         <a href="/privacy.html">プライバシーポリシー</a>
