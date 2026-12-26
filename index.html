@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>長野県 諏訪ノート｜諏訪・茅野の観光・グルメ・温泉・スキー場・歴史ガイド</title>
-  <meta name="description" content="長野県・諏訪エリア（茅野市・諏訪市・下諏訪町・岡谷市）の地元目線ガイド。諏訪大社や立石公園、茅野周辺のスキー場・温泉・信州そば「長寿更科」・テンホウ・東洋のスイスなど、旅行や週末のお出かけに役立つ一次情報をまとめています。">
+  <meta name="description" content="長野県・諏訪エリア（茅野市・諏訪市・下諏訪町・岡谷市）の地元目線ガイド。諏訪大社や立石公園、茅野周辺のスキー場・温泉・岡谷うなぎ・信州そば「長寿更科」・テンホウ・東洋のスイスなど、旅行や週末のお出かけに役立つ一次情報をまとめています。">
   <link rel="canonical" href="https://suwa-blog.com/">
   <meta property="og:title" content="長野県 諏訪ノート｜諏訪・茅野の観光・グルメ・温泉・スキー場・歴史ガイド">
   <meta property="og:description" content="長野県・諏訪と茅野の観光・グルメ・温泉・スキー場・歴史を地元目線でわかりやすく紹介する地域ガイドブログ。">
@@ -14,6 +14,172 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" href="/suwa-blog_favicon.svg" type="image/svg+xml">
+  <style>
+    /* トップページ専用：links.html風のコンパクトなボタン一覧 */
+    .hero {
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 0.87rem;
+      line-height: 1.6;
+    }
+    .filter-bar {
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .filter-btn {
+      padding: 6px 11px;
+      font-size: 0.8rem;
+    }
+    .list-count {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--sub);
+      margin: 0 0 10px 4px;
+      letter-spacing: 0.04em;
+    }
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .link-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--suwa-green);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: var(--text);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.035);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    @media (hover: hover) {
+      .link-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 14px rgba(27, 77, 62, 0.08);
+      }
+    }
+    .link-btn:active {
+      transform: scale(0.988);
+      opacity: 0.9;
+    }
+    /* メインカテゴリーごとの左枠線カラー */
+    .link-btn[data-cat^="history"]     { border-left-color: var(--suwa-shu); }
+    .link-btn[data-cat^="sightseeing"] { border-left-color: var(--suwa-sightseeing); }
+    .link-btn[data-cat^="onsen"]       { border-left-color: var(--suwa-onsen); }
+    .link-btn[data-cat^="gourmet"]     { border-left-color: var(--suwa-gold); }
+    .link-btn[data-cat^="company"]     { border-left-color: var(--suwa-lake); }
+
+    .link-btn.featured {
+      background: linear-gradient(180deg, #ffffff 0%, #f5faf7 100%);
+    }
+    .link-icon {
+      font-size: 1.4rem;
+      flex-shrink: 0;
+      width: 32px;
+      text-align: center;
+      line-height: 1;
+    }
+    .link-body {
+      flex: 1;
+      min-width: 0;
+    }
+    .link-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 3px;
+      font-size: 0.7rem;
+      color: var(--sub);
+      line-height: 1.3;
+    }
+    .link-meta time {
+      opacity: 0.85;
+    }
+    .link-meta .badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      color: #ffffff;
+      padding: 1px 7px;
+      border-radius: 999px;
+      line-height: 1.4;
+    }
+    .badge-new { background: #c2410c; }
+    .badge-hot { background: #0f766e; }
+    .link-meta .mini-tag {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 0.66rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .link-title {
+      font-family: inherit;
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+      line-height: 1.36;
+      color: var(--text);
+    }
+    .link-sub {
+      display: block;
+      margin: 3px 0 0;
+      font-size: 0.77rem;
+      color: var(--sub);
+      line-height: 1.4;
+    }
+    .link-arrow {
+      color: var(--suwa-green);
+      font-weight: 700;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+      padding-left: 2px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 16px auto;
+        padding: 0 14px;
+      }
+      .hero {
+        padding: 16px 16px;
+        margin-bottom: 14px;
+      }
+      .hero h1 {
+        font-size: 1.14rem;
+      }
+      .hero p {
+        font-size: 0.81rem;
+      }
+      .link-btn {
+        padding: 11px 12px;
+        gap: 10px;
+      }
+      .link-icon {
+        font-size: 1.32rem;
+        width: 28px;
+      }
+      .link-title {
+        font-size: 0.92rem;
+      }
+      .link-sub {
+        font-size: 0.75rem;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -30,158 +196,223 @@
   <main class="container">
     <section class="hero">
       <h1>長野県・諏訪と茅野の地元目線ガイド</h1>
-      <p>諏訪大社・立石公園・八ヶ岳エリアのスキー場や温泉、地元で愛される信州そば・グルメ、ものづくりの歴史まで、実体験と一次情報をもとにわかりやすくまとめています。</p>
+      <p>観光・温泉・スキー場・信州そば・地元グルメ・歴史まで、実体験と一次情報でまとめています。</p>
     </section>
 
-    <div class="filter-bar">
-      <button class="filter-btn active" data-cat="all">すべて</button>
-      <button class="filter-btn" data-cat="sightseeing">観光・絶景</button>
-      <button class="filter-btn" data-cat="onsen">温泉</button>
-      <button class="filter-btn" data-cat="gourmet">グルメ</button>
-      <button class="filter-btn" data-cat="history">歴史・神社</button>
-      <button class="filter-btn" data-cat="company">地元企業・産業</button>
+    <div class="filter-bar" role="group" aria-label="記事カテゴリー絞り込み">
+      <button type="button" class="filter-btn active" data-cat="all" aria-pressed="true">すべて</button>
+      <button type="button" class="filter-btn" data-cat="sightseeing" aria-pressed="false">観光・絶景</button>
+      <button type="button" class="filter-btn" data-cat="onsen" aria-pressed="false">温泉</button>
+      <button type="button" class="filter-btn" data-cat="gourmet" aria-pressed="false">グルメ</button>
+      <button type="button" class="filter-btn" data-cat="history" aria-pressed="false">歴史・神社</button>
+      <button type="button" class="filter-btn" data-cat="company" aria-pressed="false">地元企業・産業</button>
     </div>
 
-    <div class="post-list">
-      <a class="post-card" href="/posts/2026-12-23-okaya-unagi-guide.html" data-cat="gourmet sightseeing">
-        <div class="post-meta">
-          <time datetime="2026-12-23">2026-12-23</time>
-          <span class="tag tag-gourmet">グルメ</span>
-          <span class="tag tag-sightseeing">観光・絶景</span>
+    <p class="list-count" id="list-count" aria-live="polite">全15記事</p>
+
+    <div class="link-list">
+      <a class="link-btn featured" href="/posts/2026-12-23-okaya-unagi-guide.html" data-cat="gourmet history">
+        <span class="link-icon" aria-hidden="true">🍱</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="badge badge-new">NEW</span>
+            <span class="mini-tag tag-gourmet">グルメ</span>
+            <span class="mini-tag tag-history">歴史・神社</span>
+            <time datetime="2026-12-23">2026-12-23</time>
+          </div>
+          <h2 class="link-title">岡谷「うなぎのまち」完全ガイド</h2>
+          <p class="link-sub">焼き方の特徴・寒の土用丑の日・名店まとめ</p>
         </div>
-        <h2>【岡谷うなぎガイド】諏訪湖畔で味わう名店選び・アクセス・予約のコツまとめ</h2>
-        <p>うなぎの街として知られる長野県・岡谷エリアの楽しみ方をまとめました。観光やドライブとあわせて立ち寄りやすいチェックポイントを整理しています。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-22-suwa-taisha-4sha-meguri.html" data-cat="history sightseeing">
-        <div class="post-meta">
-          <time datetime="2026-12-22">2026-12-22</time>
-          <span class="tag">歴史・神社</span>
-          <span class="tag tag-sightseeing">観光・絶景</span>
+      <a class="link-btn" href="/posts/2026-12-22-suwa-taisha-4sha-meguri.html" data-cat="history sightseeing">
+        <span class="link-icon" aria-hidden="true">⛩️</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="badge badge-hot">おすすめ</span>
+            <span class="mini-tag tag-history">歴史・神社</span>
+            <span class="mini-tag tag-sightseeing">観光・絶景</span>
+            <time datetime="2026-12-22">2026-12-22</time>
+          </div>
+          <h2 class="link-title">諏訪大社「四社めぐり」完全ガイド</h2>
+          <p class="link-sub">車＆電車モデルコース・駐車場・御朱印レポ</p>
         </div>
-        <h2>【完全ガイド】長野県・諏訪大社「四社めぐり」｜歴史・車と電車のアクセス・1日モデルスケジュール＆実物御朱印レポ</h2>
-        <p>上社（本宮・前宮）と下社（春宮・秋宮）を巡る諏訪大社「四社めぐり」。四社すべての境内写真とともに、古代信仰や御柱祭の歴史、車・公共交通機関の移動コツと1日モデルスケジュール、4つ集めると円になる実物御朱印レポまでまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-21-suwa-oriental-switzerland-model-course.html" data-cat="sightseeing company">
-        <div class="post-meta">
-          <time datetime="2026-12-21">2026-12-21</time>
-          <span class="tag tag-sightseeing">観光・絶景</span>
-          <span class="tag tag-company">地元企業・産業</span>
+      <a class="link-btn" href="/posts/2026-12-21-suwa-oriental-switzerland-model-course.html" data-cat="sightseeing company">
+        <span class="link-icon" aria-hidden="true">🚃</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-sightseeing">観光・絶景</span>
+            <span class="mini-tag tag-company">地元企業</span>
+            <time datetime="2026-12-21">2026-12-21</time>
+          </div>
+          <h2 class="link-title">「東洋のスイス」電車で巡る1日コース</h2>
+          <p class="link-sub">シルク博物館・くらすわ・片倉館・立石公園</p>
         </div>
-        <h2>【車なしOK】「東洋のスイス」岡谷・上諏訪1日モデルコース｜シルク博物館・くらすわ・片倉館・立石公園を巡る電車旅</h2>
-        <p>1日の予算目安・タイムスケジュール・失敗しない4つの罠まで丸わかり！動く製糸工場「岡谷蚕糸博物館」から「くらすわ」、国重要文化財「片倉館」、夕景の「立石公園」、駅ホームの足湯まで車なしで巡る完全ガイド。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-20-chino-chojusarashina-vol2.html" data-cat="gourmet">
-        <div class="post-meta">
-          <time datetime="2026-12-20">2026-12-20</time>
-          <span class="tag tag-gourmet">グルメ</span>
+      <a class="link-btn" href="/posts/2026-12-20-chino-chojusarashina-vol2.html" data-cat="gourmet">
+        <span class="link-icon" aria-hidden="true">🥢</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-gourmet">グルメ</span>
+            <time datetime="2026-12-20">2026-12-20</time>
+          </div>
+          <h2 class="link-title">茅野「長寿更科」第2弾｜手打ち＆寒晒し蕎麦</h2>
+          <p class="link-sub">公式動画2本・料理写真・予約の注意点</p>
         </div>
-        <h2>【長寿更科 第2弾】2代目が継ぐ「手打ちの技」＆幻の寒晒し蕎麦（公式動画2本）｜公式Instagramと失敗しない攻略ガイド</h2>
-        <p>茅野市・ビーナスライン沿いの名店「長寿更科」深掘り編！2代目が受け継ぐ蕎麦打ち動画、茅野市公式の「献上寒晒し蕎麦」ドキュメンタリー動画、公式Instagramの料理写真4選、5カテゴリ別メニュー案内と夜営業・予約の注意点までまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-20-chino-ski-resorts-guide.html" data-cat="sightseeing">
-        <div class="post-meta">
-          <time datetime="2026-12-20">2026-12-20</time>
-          <span class="tag tag-sightseeing">観光・絶景</span>
+      <a class="link-btn" href="/posts/2026-12-20-chino-ski-resorts-guide.html" data-cat="sightseeing">
+        <span class="link-icon" aria-hidden="true">⛷️</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="badge badge-hot">冬の人気</span>
+            <span class="mini-tag tag-sightseeing">観光・絶景</span>
+            <time datetime="2026-12-20">2026-12-20</time>
+          </div>
+          <h2 class="link-title">茅野から行けるスキー場おすすめ10選</h2>
+          <p class="link-sub">料金比較・初心者2in1／山なら車山</p>
         </div>
-        <h2>【地元民ガチ厳選】茅野から行けるスキー場おすすめ10選｜最新リフト料金＆初心者は「2in1」、山を滑る快感なら「車山」一択！</h2>
-        <p>晴天率80％超え＆車で50分圏内に10か所以上！2026-27最新リフト料金・予算目安・視覚スペック比較表つき。初心者最強の「2in1」、山を滑る快感の「車山高原」、現地で詰む5つの罠まで地元目線で凝縮。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-19-chino-station-waiting-guide.html" data-cat="sightseeing gourmet">
-        <div class="post-meta">
-          <time datetime="2026-12-19">2026-12-19</time>
-          <span class="tag tag-sightseeing">観光・絶景</span>
-          <span class="tag tag-gourmet">グルメ</span>
+      <a class="link-btn" href="/posts/2026-12-19-chino-station-waiting-guide.html" data-cat="sightseeing gourmet">
+        <span class="link-icon" aria-hidden="true">🚉</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-sightseeing">観光・絶景</span>
+            <span class="mini-tag tag-gourmet">グルメ</span>
+            <time datetime="2026-12-19">2026-12-19</time>
+          </div>
+          <h2 class="link-title">JR茅野駅「待ち時間・乗り換え」完全攻略</h2>
+          <p class="link-sub">バス現金の罠・駅そば・8Peaks・市民館</p>
         </div>
-        <h2>JR茅野駅「待ち時間・乗り換え」完全攻略ガイド｜バス現金＆休業日の罠・駅そば・8Peaks・市民館まとめ</h2>
-        <p>特急あずさや蓼科・白樺湖方面のバス待ちに！30分・1時間・2時間別の過ごし方から、駅前リニューアル「8Peaks living」、駅そば・モン蓼科・茅野市民館、アルピコバスの注意点まで現地写真つきで解説。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-16-suwa-tateishi-park-guide.html" data-cat="sightseeing">
-        <div class="post-meta">
-          <time datetime="2026-12-16">2026-12-16</time>
-          <span class="tag tag-sightseeing">観光・絶景</span>
+      <a class="link-btn" href="/posts/2026-12-16-suwa-tateishi-park-guide.html" data-cat="sightseeing">
+        <span class="link-icon" aria-hidden="true">🌅</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-sightseeing">観光・絶景</span>
+            <time datetime="2026-12-16">2026-12-16</time>
+          </div>
+          <h2 class="link-title">諏訪湖の絶景「立石公園」ガイド</h2>
+          <p class="link-sub">夕日＆夜景の狙い目・時計台・駐車場ガイド</p>
         </div>
-        <h2>諏訪湖の絶景「立石公園」ガイド｜アニメ『君の名は。』の聖地と夕日・夜景・アクセスまとめ</h2>
-        <p>諏訪湖を一望する高台「立石公園」の楽しみ方を徹底ガイド！マジックアワーの夕日・夜景の狙い目や、実は日時計になっている白い時計台の秘密、上諏訪駅からのアクセスと駐車場の注意点をまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-16-suwa-chino-onsen-guide.html" data-cat="onsen">
-        <div class="post-meta">
-          <time datetime="2026-12-16">2026-12-16</time>
-          <span class="tag tag-onsen">温泉</span>
+      <a class="link-btn" href="/posts/2026-12-16-suwa-chino-onsen-guide.html" data-cat="onsen">
+        <span class="link-icon" aria-hidden="true">♨️</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-onsen">温泉</span>
+            <time datetime="2026-12-16">2026-12-16</time>
+          </div>
+          <h2 class="link-title">諏訪・茅野の日帰り温泉どこ行く？選び方</h2>
+          <p class="link-sub">湖畔のレトロ外湯〜八ヶ岳・蓼科の秘湯</p>
         </div>
-        <h2>【保存版】長野・諏訪と茅野の温泉どこ行く？湖畔のレトロ湯から八ヶ岳の秘湯まで、失敗しない選び方ガイド</h2>
-        <p>上諏訪・下諏訪のレトロな外湯や片倉館から、蓼科・奥蓼科の秘湯・日帰り温泉まで目的別に厳選！観光やスキー帰りに立ち寄りやすい温泉の選び方と入浴マナーをまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-15-suwa-chino-kanten-history.html" data-cat="history gourmet">
-        <div class="post-meta">
-          <time datetime="2026-12-15">2026-12-15</time>
-          <span class="tag">歴史・神社</span>
-          <span class="tag tag-gourmet">グルメ</span>
+      <a class="link-btn" href="/posts/2026-12-15-suwa-chino-kanten-history.html" data-cat="history gourmet">
+        <span class="link-icon" aria-hidden="true">❄️</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-history">歴史・神社</span>
+            <span class="mini-tag tag-gourmet">グルメ</span>
+            <time datetime="2026-12-15">2026-12-15</time>
+          </div>
+          <h2 class="link-title">なぜ茅野・諏訪は「天然寒天」の名産地なの？</h2>
+          <p class="link-sub">冬の凍み文化と歴史・かんてんぱぱの物語</p>
         </div>
-        <h2>なぜ茅野・諏訪は「寒天」の名産地なのか？冬の凍み文化と歴史・おすすめスポットまとめ</h2>
-        <p>晴天率の高さと氷点下の冷え込みが生んだ茅野・諏訪の伝統産業「天然角寒天」。寒天づくりの歴史や独特の凍み（しみ）文化、地元ならではの楽しみ方をわかりやすく解説します。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-07-chino-chojusarashina-soba.html" data-cat="gourmet">
-        <div class="post-meta">
-          <time datetime="2026-12-07">2026-12-07</time>
-          <span class="tag tag-gourmet">グルメ</span>
+      <a class="link-btn" href="/posts/2026-12-07-chino-chojusarashina-soba.html" data-cat="gourmet">
+        <span class="link-icon" aria-hidden="true">🍽️</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-gourmet">グルメ</span>
+            <time datetime="2026-12-07">2026-12-07</time>
+          </div>
+          <h2 class="link-title">茅野市「長寿更科」人気メニュー＆紹介ガイド</h2>
+          <p class="link-sub">白い更科そば・天ざる・営業時間とアクセス</p>
         </div>
-        <h2>茅野市「長寿更科」人気メニュー＆紹介ガイド｜名物の更科そば・寒晒しそば・営業時間とアクセス</h2>
-        <p>ビーナスライン沿いの人気手打ちそば処「長寿更科」。天ざる・定食などの人気メニューの選び方や期間限定「寒晒し蕎麦」、公式Instagram写真4選＆公式HPメニュー案内、予算・予約の注意点・アクセス地図までまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-07-suwa-oriental-switzerland.html" data-cat="company history">
-        <div class="post-meta">
-          <time datetime="2026-12-07">2026-12-07</time>
-          <span class="tag tag-company">地元企業・産業</span>
-          <span class="tag">歴史・神社</span>
+      <a class="link-btn" href="/posts/2026-12-07-suwa-oriental-switzerland.html" data-cat="company history">
+        <span class="link-icon" aria-hidden="true">🏭</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-company">地元企業</span>
+            <span class="mini-tag tag-history">歴史・神社</span>
+            <time datetime="2026-12-07">2026-12-07</time>
+          </div>
+          <h2 class="link-title">なぜ諏訪は「東洋のスイス」と呼ばれるの？</h2>
+          <p class="link-sub">シルクの街から時計・精密機器の聖地へ</p>
         </div>
-        <h2>なぜ諏訪は「東洋のスイス」と呼ばれるのか？製糸業から精密工業へ発展した歴史と地元ものづくり企業</h2>
-        <p>明治の製糸業から時計・カメラ・工作機械などの精密工業へ。諏訪エリアが「東洋のスイス」と呼ばれ、世界シェアを持つ地元企業が集積する背景を歴史とともに深掘りします。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-06-minnano-tenho-suwa.html" data-cat="gourmet">
-        <div class="post-meta">
-          <time datetime="2026-12-06">2026-12-06</time>
-          <span class="tag tag-gourmet">グルメ</span>
+      <a class="link-btn" href="/posts/2026-12-06-minnano-tenho-suwa.html" data-cat="gourmet">
+        <span class="link-icon" aria-hidden="true">🍜</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-gourmet">グルメ</span>
+            <time datetime="2026-12-06">2026-12-06</time>
+          </div>
+          <h2 class="link-title">長野ソウルフード「みんなのテンホウ」ガイド</h2>
+          <p class="link-sub">看板タンタンメン＆餃子・毎月14日の割引</p>
         </div>
-        <h2>長野に行ったら一度は食べたい！「みんなのテンホウ」初心者ガイド｜看板タンタンメン＆餃子を実食レポ</h2>
-        <p>合計1,010円で大満足のやさしい辛さの「タンタンメン」と「定番ぎょうざ」を実食！卓上ニンニクの味変テクや、毎月14日の割引デーまで写真付きでまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-05-suwa-gokura-sake.html" data-cat="gourmet">
-        <div class="post-meta">
-          <time datetime="2026-12-05">2026-12-05</time>
-          <span class="tag tag-gourmet">グルメ</span>
+      <a class="link-btn" href="/posts/2026-12-05-suwa-gokura-sake.html" data-cat="gourmet">
+        <span class="link-icon" aria-hidden="true">🍶</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-gourmet">グルメ</span>
+            <time datetime="2026-12-05">2026-12-05</time>
+          </div>
+          <h2 class="link-title">諏訪五蔵「酒蔵めぐり」完全ガイド</h2>
+          <p class="link-sub">ごくらくセット・5蔵の営業時間と歩き方</p>
         </div>
-        <h2>【保存版】諏訪五蔵「酒蔵めぐり」完全ガイド｜ごくらくセット・5蔵の営業時間と歩き方</h2>
-        <p>上諏訪駅から徒歩圏内、わずか500mに並ぶ5つの酒蔵。名物「ごくらくセット（4,000円）」の楽しみ方や各蔵の営業時間・定休日、歩き方のコツを写真付きでまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-04-suwa-taisha-shimosha.html" data-cat="history">
-        <div class="post-meta">
-          <time datetime="2026-12-04">2026-12-04</time>
-          <span class="tag">歴史・神社</span>
+      <a class="link-btn" href="/posts/2026-12-04-suwa-taisha-shimosha.html" data-cat="history">
+        <span class="link-icon" aria-hidden="true">⛩️</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-history">歴史・神社</span>
+            <time datetime="2026-12-04">2026-12-04</time>
+          </div>
+          <h2 class="link-title">諏訪大社「下社（春宮・秋宮）」歩き方ガイド</h2>
+          <p class="link-sub">春宮〜秋宮の移動・駐車場・万治の石仏</p>
         </div>
-        <h2>諏訪大社「下社」歩き方ガイド｜春宮から秋宮の移動・駐車場・見どころの違いを解説</h2>
-        <p>下諏訪町に鎮座する春宮と秋宮の違いや見どころ、春宮から秋宮への移動方法・無料駐車場情報、万治の石仏や旧中山道の町歩きルートを写真付きでまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
 
-      <a class="post-card" href="/posts/2026-12-03-suwa-taisha-kamisha.html" data-cat="history">
-        <div class="post-meta">
-          <time datetime="2026-12-03">2026-12-03</time>
-          <span class="tag">歴史・神社</span>
+      <a class="link-btn" href="/posts/2026-12-03-suwa-taisha-kamisha.html" data-cat="history">
+        <span class="link-icon" aria-hidden="true">🌲</span>
+        <div class="link-body">
+          <div class="link-meta">
+            <span class="mini-tag tag-history">歴史・神社</span>
+            <time datetime="2026-12-03">2026-12-03</time>
+          </div>
+          <h2 class="link-title">諏訪大社「上社（本宮・前宮）」歩き方ガイド</h2>
+          <p class="link-sub">本宮と前宮の違い・御柱・水眼の清流</p>
         </div>
-        <h2>【初心者向け】長野県・諏訪大社「上社」の歩き方｜本宮と前宮の違い・見どころを写真付きで解説</h2>
-        <p>「本宮と前宮ってどう違うの？」「本宮に本殿がない理由は？」という疑問から、硯石・布橋・4本の御柱・水眼の清流、おすすめの巡り方まで写真付きでまとめました。</p>
+        <span class="link-arrow" aria-hidden="true">›</span>
       </a>
     </div>
   </main>
@@ -194,22 +425,33 @@
 
   <script>
     const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.post-card');
+    const cards = document.querySelectorAll('.link-btn');
+    const countEl = document.getElementById('list-count');
+
+    countEl.textContent = `全${cards.length}記事`;
 
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
+        buttons.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
+
         const cat = btn.dataset.cat;
+        let visibleCount = 0;
 
         cards.forEach(card => {
           const cats = (card.dataset.cat || '').trim().split(/\s+/).filter(Boolean);
-          if (cat === 'all' || cats.includes(cat)) {
-            card.style.display = '';
-          } else {
-            card.style.display = 'none';
-          }
+          const show = (cat === 'all' || cats.includes(cat));
+          card.style.display = show ? '' : 'none';
+          if (show) visibleCount++;
         });
+
+        countEl.textContent = (cat === 'all')
+          ? `全${visibleCount}記事`
+          : `${btn.textContent}：${visibleCount}記事`;
       });
     });
   </script>
