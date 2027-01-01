@@ -32,11 +32,36 @@
       border-radius: 8px;
       display: block;
     }
+    /* 縦長写真など、切り抜かずに全体を見せる2列グリッド */
+    .photo-grid.no-crop img {
+      aspect-ratio: auto;
+      height: auto;
+      object-fit: initial;
+    }
     .photo-grid figcaption {
       font-size: 0.8rem;
       color: var(--sub);
       margin-top: 6px;
       line-height: 1.45;
+    }
+    /* 縦長写真を単独で大きく全体表示する枠 */
+    .photo-portrait {
+      margin: 22px 0;
+      text-align: center;
+    }
+    .photo-portrait img {
+      width: 100%;
+      max-width: 480px;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto;
+    }
+    .photo-portrait figcaption {
+      font-size: 0.84rem;
+      color: var(--sub);
+      margin-top: 8px;
+      line-height: 1.5;
     }
     @media (max-width: 600px) {
       .photo-grid {
@@ -219,7 +244,7 @@
         <h3>① 復元天守閣と野面積みの石垣</h3>
         <p>冠木門をくぐると、野面積みの石垣の上に3層の天守閣がそびえます。内部の資料館では諏訪藩ゆかりの品々を見学でき、最上階からは諏訪市街や周囲の山々を望めます。</p>
 
-        <div class="photo-grid">
+        <div class="photo-grid no-crop">
           <figure>
             <img src="/images/takashima-castle-tenshu-kadomatsu.jpg" alt="青空の下に立つ高島城天守閣とのぼり旗・門松">
             <figcaption>澄んだ冬の青空に映える復元天守閣。年末年始は門松も飾られます</figcaption>
@@ -301,16 +326,15 @@
         <h2 id="gokoku">4. あわせて参拝！公園内の「諏訪護国神社」と実物御朱印</h2>
         <p>高島公園の敷地内には<strong>「諏訪護国神社（すわごこくじんじゃ）」</strong>が鎮座しています。拝殿の左右には諏訪らしく立派な<strong>御柱（おんばしら）</strong>が立ち、社務所では<strong>「高島城跡鎮座 諏訪護國神社」</strong>と記された御朱印をいただくことができます。</p>
 
-        <div class="photo-grid">
-          <figure>
-            <img src="/images/gokoku-shrine-haiden-wide.jpg" alt="左右に御柱が立つ諏訪護国神社の拝殿全景と残雪">
-            <figcaption>左右に御柱が立つ諏訪護国神社の拝殿</figcaption>
-          </figure>
-          <figure>
-            <img src="/images/gokoku-shrine-goshuin-haiden.jpg" alt="拝殿正面を背景にした「高島城跡鎮座 諏訪護國神社」の御朱印">
-            <figcaption>「高島城跡鎮座」と記された実物御朱印</figcaption>
-          </figure>
-        </div>
+        <figure style="margin: 20px 0; text-align: center;">
+          <img src="/images/gokoku-shrine-haiden-wide.jpg" alt="左右に御柱が立つ諏訪護国神社の拝殿全景と残雪">
+          <figcaption style="font-size: 0.85rem; color: var(--sub); margin-top: 8px;">左右に御柱が立つ諏訪護国神社の拝殿。残雪と冬の空気の中で凛とした佇まいでした</figcaption>
+        </figure>
+
+        <figure class="photo-portrait">
+          <img src="/images/gokoku-shrine-goshuin-haiden.jpg" alt="拝殿正面を背景にした「高島城跡鎮座 諏訪護國神社」の御朱印">
+          <figcaption>拝殿を背景にいただいた実物御朱印。「高島城跡鎮座」の文字が印象的です</figcaption>
+        </figure>
 
         <h2 id="access">5. アクセス・駐車場・あわせて巡りたい周辺スポット</h2>
         <p>JR上諏訪駅から徒歩圏内で、車でも電車旅でも組み込みやすい立地です。現地の案内図を目安に、駐車場から冠木橋・天守閣・護国神社を一周してみてください。</p>
